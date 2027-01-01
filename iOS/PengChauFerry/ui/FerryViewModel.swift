@@ -70,7 +70,7 @@ final class FerryViewModel: ObservableObject {
         updateState(from: pier, dow: getDay(date: today), autoRefresh: true, filtered: true)
     }
 
-    private func refreshAndUpdate(from: FerryPier?) {
+    private func refreshAndUpdate(from: FerryPier?, filtered: Bool = true) {
         let group = DispatchGroup()
 
         group.enter()
@@ -86,7 +86,7 @@ final class FerryViewModel: ObservableObject {
         group.notify(queue: .main) {
             Preferences().lastRefresh = .now()
             if let it = from, self.state?.from == it {
-                self.updateState(from: it, dow: self.getDay(date: self.today), autoRefresh: false, filtered: true)
+                self.updateState(from: it, dow: self.getDay(date: self.today), autoRefresh: false, filtered: filtered)
             }
         }
     }
@@ -97,7 +97,8 @@ final class FerryViewModel: ObservableObject {
 
     func fetchAll() {
         if let it = state {
-            updateState(from: it.from, dow: it.day, autoRefresh: true, filtered: false)
+            updateState(from: it.from, dow: it.day, autoRefresh: false, filtered: false)
+            refreshAndUpdate(from: it.from, filtered: false)
         }
     }
 

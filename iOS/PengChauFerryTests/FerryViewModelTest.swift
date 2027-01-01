@@ -32,11 +32,7 @@ class FerryViewModelTest: XCTestCase {
     func testSwitchPier() {
         let vm = FerryViewModel(ferryRepository: FR(), holidayRepository: HR())
         let expectation = self.expectation(description: "switchPier")
-        let cancel = vm.$state.sink { state in
-            if state != nil {
-                expectation.fulfill()
-            }
-        }
+        let cancel = vm.$state.compactMap { $0 }.prefix(1).sink { _ in expectation.fulfill() }
         vm.switchPier(.Central)
         waitForExpectations(timeout: 1.0)
         XCTAssertNotNil(vm.state)
