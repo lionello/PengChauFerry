@@ -29,6 +29,8 @@
 		DD41A9282414BE0E00F38991 /* HolidayRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD41A9172414BE0D00F38991 /* HolidayRepository.swift */; };
 		DD41A9292414BE0E00F38991 /* LocalDateTime.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD41A9182414BE0D00F38991 /* LocalDateTime.swift */; };
 		DD41A92A2414BE0E00F38991 /* JsonFetcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD41A9192414BE0D00F38991 /* JsonFetcher.swift */; };
+		A05C10CA0000000000000003 /* TransportDepartmentTimetable.swift in Sources */ = {isa = PBXBuildFile; fileRef = A05C10CA0000000000000004 /* TransportDepartmentTimetable.swift */; };
+		A05C10CA0000000000000001 /* ConditionalSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = A05C10CA0000000000000002 /* ConditionalSource.swift */; };
 		DD41A92B2414BE0E00F38991 /* SQLiteDatabase.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD41A91A2414BE0E00F38991 /* SQLiteDatabase.swift */; };
 		DD41A92C2414BE0E00F38991 /* FerryPier.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD41A91B2414BE0E00F38991 /* FerryPier.swift */; };
 		DD41A92D2414BE0E00F38991 /* HolidayDao.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD41A91C2414BE0E00F38991 /* HolidayDao.swift */; };
@@ -44,6 +46,7 @@
 		DDBE86E92415235900BA2C8E /* db.json in Resources */ = {isa = PBXBuildFile; fileRef = DDBE86E82415235900BA2C8E /* db.json */; };
 		DDBE86EB2415250300BA2C8E /* JsonData.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDBE86EA2415250300BA2C8E /* JsonData.swift */; };
 		DDBE86EF241530BD00BA2C8E /* JsonDataTest.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDBE86EE241530BD00BA2C8E /* JsonDataTest.swift */; };
+		A05C10CA0000000000000005 /* ConditionalSourceTest.swift in Sources */ = {isa = PBXBuildFile; fileRef = A05C10CA0000000000000006 /* ConditionalSourceTest.swift */; };
 		DDBE86F024159C7900BA2C8E /* db.json in Resources */ = {isa = PBXBuildFile; fileRef = DDBE86E82415235900BA2C8E /* db.json */; };
 		DDD60CB3241DD72F003F5E84 /* LocationViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDD60CB2241DD72F003F5E84 /* LocationViewModel.swift */; };
 /* End PBXBuildFile section */
@@ -94,6 +97,8 @@
 		DD41A9172414BE0D00F38991 /* HolidayRepository.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = HolidayRepository.swift; sourceTree = "<group>"; };
 		DD41A9182414BE0D00F38991 /* LocalDateTime.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = LocalDateTime.swift; sourceTree = "<group>"; };
 		DD41A9192414BE0D00F38991 /* JsonFetcher.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = JsonFetcher.swift; sourceTree = "<group>"; };
+		A05C10CA0000000000000004 /* TransportDepartmentTimetable.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TransportDepartmentTimetable.swift; sourceTree = "<group>"; };
+		A05C10CA0000000000000002 /* ConditionalSource.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ConditionalSource.swift; sourceTree = "<group>"; };
 		DD41A91A2414BE0E00F38991 /* SQLiteDatabase.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SQLiteDatabase.swift; sourceTree = "<group>"; };
 		DD41A91B2414BE0E00F38991 /* FerryPier.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FerryPier.swift; sourceTree = "<group>"; };
 		DD41A91C2414BE0E00F38991 /* HolidayDao.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = HolidayDao.swift; sourceTree = "<group>"; };
@@ -112,6 +117,7 @@
 		DDBE86E82415235900BA2C8E /* db.json */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.json; path = db.json; sourceTree = "<group>"; };
 		DDBE86EA2415250300BA2C8E /* JsonData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JsonData.swift; sourceTree = "<group>"; };
 		DDBE86EE241530BD00BA2C8E /* JsonDataTest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JsonDataTest.swift; sourceTree = "<group>"; };
+		A05C10CA0000000000000006 /* ConditionalSourceTest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConditionalSourceTest.swift; sourceTree = "<group>"; };
 		DDD60CB2241DD72F003F5E84 /* LocationViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationViewModel.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -180,6 +186,8 @@
 				DD41A9162414BE0D00F38991 /* HongKongHolidayFetcher.swift */,
 				DDBE86EA2415250300BA2C8E /* JsonData.swift */,
 				DD41A9192414BE0D00F38991 /* JsonFetcher.swift */,
+				A05C10CA0000000000000004 /* TransportDepartmentTimetable.swift */,
+				A05C10CA0000000000000002 /* ConditionalSource.swift */,
 				DD41A9182414BE0D00F38991 /* LocalDateTime.swift */,
 				DD6EEF1B24414D6900ADD3E6 /* Preferences.swift */,
 				DD41A8DF2414BDC100F38991 /* SceneDelegate.swift */,
@@ -211,6 +219,7 @@
 				DD41A8F42414BDC300F38991 /* FerryViewModelTest.swift */,
 				DD41A8F62414BDC300F38991 /* Info.plist */,
 				DDBE86EE241530BD00BA2C8E /* JsonDataTest.swift */,
+				A05C10CA0000000000000006 /* ConditionalSourceTest.swift */,
 				DDB8A78124403F63000D77A8 /* LocalDateTimeTest.swift */,
 				DD6EEF1D2441549800ADD3E6 /* PreferencesTest.swift */,
 			);
@@ -423,6 +432,8 @@
 				DD41A9222414BE0E00F38991 /* FerryViewModel.swift in Sources */,
 				DD41A92E2414BE0E00F38991 /* FerryRepository.swift in Sources */,
 				DD41A92A2414BE0E00F38991 /* JsonFetcher.swift in Sources */,
+				A05C10CA0000000000000003 /* TransportDepartmentTimetable.swift in Sources */,
+				A05C10CA0000000000000001 /* ConditionalSource.swift in Sources */,
 				DD6EEF1C24414D6900ADD3E6 /* Preferences.swift in Sources */,
 				DDBE86EB2415250300BA2C8E /* JsonData.swift in Sources */,
 				DD41A9202414BE0E00F38991 /* FerryRow.swift in Sources */,
@@ -438,6 +449,7 @@
 			files = (
 				DD41A8F52414BDC300F38991 /* FerryViewModelTest.swift in Sources */,
 				DDBE86EF241530BD00BA2C8E /* JsonDataTest.swift in Sources */,
+				A05C10CA0000000000000005 /* ConditionalSourceTest.swift in Sources */,
 				DDB8A78224403F63000D77A8 /* LocalDateTimeTest.swift in Sources */,
 				DD22AC0124D683E500B525E7 /* FerryDaoTest.swift in Sources */,
 				DD41A93C2414C63B00F38991 /* FerryDayTest.swift in Sources */,

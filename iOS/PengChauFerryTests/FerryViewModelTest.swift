@@ -25,18 +25,14 @@ class FerryViewModelTest: XCTestCase {
         let newYear2020 = LocalDate.parse("2020-01-01")!
         override func getHoliday(day: LocalDate) -> Bool { holidays.contains(day) }
         override func setHoliday(day: LocalDate, isHoliday: Bool) { holidays.insert(day) }
-        override func refresh(completion: () -> Void) { holidays.insert(newYear2020); completion() }
+        override func refresh(completion: @escaping () -> Void) { holidays.insert(newYear2020); completion() }
         override func shouldRefresh() -> Bool { false }
     }
 
     func testSwitchPier() {
         let vm = FerryViewModel(ferryRepository: FR(), holidayRepository: HR())
         let expectation = self.expectation(description: "switchPier")
-        let cancel = vm.$state.sink { state in
-            if state != nil {
-                expectation.fulfill()
-            }
-        }
+        let cancel = vm.$state.compactMap { $0 }.prefix(1).sink { _ in expectation.fulfill() }
         vm.switchPier(.Central)
         waitForExpectations(timeout: 1.0)
         XCTAssertNotNil(vm.state)

@@ -8,7 +8,7 @@
 
 import Foundation
 
-public struct Ferry: Decodable {
+public struct Ferry: Codable {
     let time: LocalTime
     let from: FerryPier
     let to: FerryPier
@@ -16,6 +16,7 @@ public struct Ferry: Decodable {
     let days: FerryDays
     let fare: String
     let via: FerryPier?
+    var nextDay: Bool? = nil
 
     var endTime: LocalTime {
         get { time.plus(seconds: dur) }

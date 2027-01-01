@@ -16,6 +16,10 @@ class FerryDao {
     }
 
     func save(result: [Ferry], piers: FerryPier...) {
+        save(result: result, piers: piers)
+    }
+
+    func save(result: [Ferry], piers: [FerryPier]) {
 //        db.writableDatabase.beginTransaction()
 //        try {
         delete(piers: piers)

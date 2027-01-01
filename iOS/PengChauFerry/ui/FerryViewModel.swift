@@ -36,7 +36,7 @@ final class FerryViewModel: ObservableObject {
     }
 
     internal func shouldRefresh(lastRefresh: LocalDateTime?) -> Bool {
-        lastRefresh == nil || (today.day == 1 && lastRefresh?.toLocalDate() != today)
+        lastRefresh?.toLocalDate() != today
     }
 
     private func shouldRefresh() -> Bool {
@@ -46,15 +46,15 @@ final class FerryViewModel: ObservableObject {
     }
 
     private func updateState(from: FerryPier, dow: FerryDay, autoRefresh: Bool, filtered: Bool) {
-        var ferries = ferryRepository.getFerries(from: from, dow: dow)
-        if autoRefresh && (ferries.isEmpty || shouldRefresh()) {
+        let yesterday = Calendar.autoupdatingCurrent.date(byAdding: .day, value: -1, to: _time)!
+        var ferries = ferryRepository.getFerries(from: from, dow: dow, previousDay: getDay(date: yesterday.toLocalDate()))
+        if filtered {
+            let now = _time.toLocalTime()
+            ferries = ferries.filter { $0.time >= now }
+        }
+        self.state = State(ferries: ferries, from: from, day: dow)
+        if autoRefresh && shouldRefresh() {
             refreshAndUpdate(from: from)
-        } else {
-            if filtered {
-                let now = _time.toLocalTime()
-                ferries = ferries.filter { $0.time >= now }
-            }
-            self.state = State(ferries: ferries, from: from, day: dow)
         }
     }
 
@@ -70,7 +70,7 @@ final class FerryViewModel: ObservableObject {
         updateState(from: pier, dow: getDay(date: today), autoRefresh: true, filtered: true)
     }
 
-    private func refreshAndUpdate(from: FerryPier?) {
+    private func refreshAndUpdate(from: FerryPier?, filtered: Bool = true) {
         let group = DispatchGroup()
 
         group.enter()
@@ -85,8 +85,8 @@ final class FerryViewModel: ObservableObject {
 
         group.notify(queue: .main) {
             Preferences().lastRefresh = .now()
-            if let it = from {
-                self.updateState(from: it, dow: self.getDay(date: self.today), autoRefresh: false, filtered: true)
+            if let it = from, self.state?.from == it {
+                self.updateState(from: it, dow: self.getDay(date: self.today), autoRefresh: false, filtered: filtered)
             }
         }
     }
@@ -97,7 +97,8 @@ final class FerryViewModel: ObservableObject {
 
     func fetchAll() {
         if let it = state {
-            updateState(from: it.from, dow: it.day, autoRefresh: true, filtered: false)
+            updateState(from: it.from, dow: it.day, autoRefresh: false, filtered: false)
+            refreshAndUpdate(from: it.from, filtered: false)
         }
     }
 

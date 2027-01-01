@@ -1,62 +1,38 @@
-//
-//  FerryRepository.swift
-//  PengChauFerry
-//
-//  Created by Lionello Lunesu on 7/3/2020.
-//  Copyright © 2020 Lionello Lunesu. All rights reserved.
-//
-
 import Foundation
 
 open class FerryRepository {
     private let ferryDao = FerryDao()
 
-    open func getFerries(from: FerryPier, dow: FerryDay) -> [Ferry] {
-        return ferryDao.query(from: from, dow: dow)
+    init() {
+        JsonFetcher.fetch { ferries, _ in
+            ferryDao.save(result: ferries, piers: FerryPier.ENUMS)
+        }
+        for (route, source) in TransportDepartmentTimetable.sources {
+            if let cached = source.cached { ferryDao.save(result: cached, piers: route.piers) }
+        }
     }
 
-    open func shouldRefresh() -> Bool {
-        return false
+    open func getFerries(from: FerryPier, dow: FerryDay) -> [Ferry] {
+        ferryDao.query(from: from, dow: dow)
     }
+
+    func getFerries(from: FerryPier, dow: FerryDay, previousDay: FerryDay) -> [Ferry] {
+        let normal = getFerries(from: from, dow: dow).filter { $0.nextDay != true }
+        let afterMidnight = getFerries(from: from, dow: previousDay).filter { $0.nextDay == true }
+        return (normal + afterMidnight).sorted { $0.time < $1.time }
+    }
+
+    open func shouldRefresh() -> Bool { false }
 
     open func refresh(completion: @escaping () -> Void) {
         let group = DispatchGroup()
-
-        group.enter()
-        JsonFetcher.fetch { ferries, _ in
-            if ferries.count > 80 {
-                ferryDao.save(result: ferries, piers: .Central, .PengChau, .HeiLingChau, .DiscoveryBay, .TrappistMonastery, .MuiWo, .CheungChau, .ChiMaWan)
+        for (route, source) in TransportDepartmentTimetable.sources {
+            group.enter()
+            source.refresh { ferries in
+                if let ferries = ferries { self.ferryDao.save(result: ferries, piers: route.piers) }
+                group.leave()
             }
-            group.leave()
         }
-
-//        group.enter()
-//        PengChauToCentralFetcher.fetch { ferries, _ in
-//            if ferries.count > 80 {
-//                ferryDao.save(result: ferries, piers: .Central, .PengChau, .HeiLingChau)
-//            }
-//            group.leave()
-//        }
-
-//        group.enter()
-//        KaitoFetcher.fetch { ferries, _ in
-//            if ferries.count > 50 {
-//                ferryDao.save(result: ferries, piers: .PengChau, .DiscoveryBay, .TrappistMonastery)
-//            }
-//            group.leave()
-//        }
-
-//        group.enter()
-//        InterIslandsFetcher.fetch { ferries, _ in
-//            if ferries.count > 10 {
-//                ferryDao.save(result: ferries, piers: .PengChau, .MuiWo, .CheungChau, .ChiMaWan)
-//            }
-//            group.leave()
-//        }
-
-        group.notify(queue: .main) {
-            completion()
-        }
+        group.notify(queue: .main, execute: completion)
     }
-
 }
