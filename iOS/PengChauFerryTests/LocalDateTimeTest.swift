@@ -65,7 +65,11 @@ class LocalDateTimeTest: XCTestCase {
         let lt = LocalTime(secs: 62.0)
         let df = DateFormatter()
         df.timeStyle = .medium
-        XCTAssertEqual("12:01:02 AM", lt.toString(df))
+        df.locale = Locale(identifier: "en_US_POSIX")
+        let formatted = lt.toString(df)
+            .replacingOccurrences(of: "\u{202F}", with: " ")
+            .replacingOccurrences(of: "\u{00A0}", with: " ")
+        XCTAssertEqual("12:01:02 AM", formatted)
     }
 
 }

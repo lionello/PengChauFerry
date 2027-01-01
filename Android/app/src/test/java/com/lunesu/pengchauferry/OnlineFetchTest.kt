@@ -4,6 +4,7 @@ import kotlinx.coroutines.runBlocking
 import org.json.JSONArray
 import org.json.JSONObject
 import org.junit.Assert.assertNotEquals
+import org.junit.Assume.assumeTrue
 import org.junit.BeforeClass
 import org.junit.Ignore
 import org.junit.Test
@@ -13,6 +14,7 @@ class OnlineFetchTest {
         @BeforeClass
         @JvmStatic
         fun setup() {
+            assumeTrue("Live source checks are opt-in", System.getenv("PENGCHAU_LIVE_TESTS") == "1")
             // SSL verification fails: ignore the certs.
             TrustAllCertificates.setup()
         }

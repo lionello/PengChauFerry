@@ -30,7 +30,7 @@ object KaitoFetcher {
                     "From Peng Chau" -> FerryPier.PengChau
                     "From Trappist Monastery" -> FerryPier.TrappistMonastery
                     "From Discovery Bay" -> FerryPier.DiscoveryBay
-                    else -> throw Error(fromText)
+                    else -> throw IllegalArgumentException(fromText)
                 }
 
                 // Trips to/from Trappist Monastery are derived from the '*' so we know the direction of travel

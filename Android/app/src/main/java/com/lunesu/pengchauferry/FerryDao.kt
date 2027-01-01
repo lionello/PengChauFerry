@@ -2,7 +2,6 @@ package com.lunesu.pengchauferry
 
 import android.content.ContentValues
 import android.database.Cursor
-import android.database.sqlite.SQLiteCursor
 import android.database.sqlite.SQLiteDatabase
 import androidx.core.database.getStringOrNull
 import org.joda.time.Duration
@@ -19,7 +18,7 @@ class FerryDao(private val db: DbOpenHelper) {
             val fare = it.getString(4) ?: ""
             val via = it.getStringOrNull(5)
             return Ferry(
-                Utils.parseTime(time)!!.first,
+                LocalTime.parse(time),
                 from,
                 FerryPier.valueOf(to),
                 Duration.standardMinutes(dur),

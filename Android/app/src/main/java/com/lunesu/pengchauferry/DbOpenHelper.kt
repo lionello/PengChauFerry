@@ -11,7 +11,10 @@ class DbOpenHelper(context: Context?) : SQLiteOpenHelper(context, if (context ==
         const val HOLIDAYS = "holidays"
 
         private const val DB_NAME = "ferry2"
-        private const val DB_VERSION = 11
+        private const val DB_VERSION = 12
+        const val FERRY_SOURCE = "ferry_source"
+        private const val CREATE_FERRY_SOURCE =
+            "CREATE TABLE $FERRY_SOURCE (url TEXT PRIMARY KEY, appVersion INTEGER NOT NULL, etag TEXT, lastModified TEXT, digest TEXT NOT NULL);"
 
         private const val CREATE_TABLE_TIMES =
             "CREATE TABLE $TIMES (time TEXT NOT NULL, `from` TEXT NOT NULL, `to` TEXT NOT NULL, durationMin INTEGER NOT NULL, days INTEGER NOT NULL, fare TEXT, via TEXT);"
@@ -27,6 +30,7 @@ class DbOpenHelper(context: Context?) : SQLiteOpenHelper(context, if (context ==
         db?.execSQL(CREATE_UNIQUE_INDEX_TIMES)
         db?.execSQL(CREATE_TABLE_HOLIDAYS)
         db?.execSQL(CREATE_INDEX_HOLIDAYS)
+        db?.execSQL(CREATE_FERRY_SOURCE)
     }
 
     override fun onUpgrade(db: SQLiteDatabase?, oldVersion: Int, newVersion: Int) {
@@ -46,5 +50,6 @@ class DbOpenHelper(context: Context?) : SQLiteOpenHelper(context, if (context ==
                 db?.execSQL(CREATE_UNIQUE_INDEX_TIMES)
             }
         }
+        if (oldVersion < 12) db?.execSQL(CREATE_FERRY_SOURCE)
     }
 }
