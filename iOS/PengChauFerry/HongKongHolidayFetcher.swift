@@ -1,21 +1,29 @@
-//
-//  HolidayFetcher.swift
-//  PengChauFerry
-//
-//  Created by Lionello Lunesu on 7/3/2020.
-//  Copyright © 2020 Lionello Lunesu. All rights reserved.
-//
-
 import Foundation
 
-class HongKongHolidayFetcher {
+enum HongKongHolidayFetcher {
+    private static let source = ConditionalSource<[String]>(
+        url: URL(string: "https://www.1823.gov.hk/common/ical/en.json")!,
+        file: ConditionalSource<[String]>.cacheFile("holidays"),
+        parse: parse
+    )
 
-    static func fetch(completion: ([LocalDate], Error?) -> Void) {
-        if let data = JsonData.load(from: Bundle.main) {
-            let dates = data.holidays.map { LocalDate.parse($0)! }
-            completion(dates, nil)
-        } else {
-            completion([], ApiError.NoData)
+    static var cached: [LocalDate] {
+        (source.cached ?? JsonData.load(from: .main)?.holidays ?? []).compactMap(LocalDate.parse)
+    }
+
+    static func fetch(completion: @escaping ([LocalDate]) -> Void) {
+        source.refresh { _ in completion(cached) }
+    }
+
+    static func parse(_ data: Data) throws -> [String] {
+        let root = try JSONSerialization.jsonObject(with: data) as? [String: Any]
+        let calendars = root?["vcalendar"] as? [[String: Any]] ?? []
+        let dates = calendars.flatMap { $0["vevent"] as? [[String: Any]] ?? [] }.compactMap { event -> String? in
+            guard let value = (event["dtstart"] as? [Any])?.first as? String, value.count == 8,
+                  value.utf8.allSatisfy({ (48...57).contains($0) }) else { return nil }
+            return "\(value.prefix(4))-\(value.dropFirst(4).prefix(2))-\(value.suffix(2))"
         }
+        guard Set(dates).count >= 15 else { throw ApiError.NoData }
+        return dates
     }
 }

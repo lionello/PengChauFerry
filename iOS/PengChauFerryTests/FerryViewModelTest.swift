@@ -25,7 +25,7 @@ class FerryViewModelTest: XCTestCase {
         let newYear2020 = LocalDate.parse("2020-01-01")!
         override func getHoliday(day: LocalDate) -> Bool { holidays.contains(day) }
         override func setHoliday(day: LocalDate, isHoliday: Bool) { holidays.insert(day) }
-        override func refresh(completion: () -> Void) { holidays.insert(newYear2020); completion() }
+        override func refresh(completion: @escaping () -> Void) { holidays.insert(newYear2020); completion() }
         override func shouldRefresh() -> Bool { false }
     }
 

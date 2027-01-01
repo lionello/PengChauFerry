@@ -53,11 +53,18 @@ struct LocalTime {
     }
 }
 
-extension LocalTime: Decodable {
+extension LocalTime: Codable {
     init(from decoder: Decoder) throws {
         let v = try decoder.singleValueContainer()
         let s = try v.decode(String.self)
-        secs = LocalTime.formatter.date(from: s)!.timeIntervalSince(LocalTime.ZERO)
+        guard let date = Self.formatter.date(from: s) else {
+            throw DecodingError.dataCorruptedError(in: v, debugDescription: "Invalid local time")
+        }
+        secs = date.timeIntervalSince(Self.ZERO)
+    }
+    func encode(to encoder: Encoder) throws {
+        var value = encoder.singleValueContainer()
+        try value.encode(description)
     }
 }
 
