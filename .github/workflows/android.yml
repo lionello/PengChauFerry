@@ -5,21 +5,35 @@ on:
     branches: [master]
     paths:
       - "Android/**"
+      - ".github/workflows/android.yml"
   pull_request:
     branches: [master]
     paths:
       - "Android/**"
+      - ".github/workflows/android.yml"
+  schedule:
+    - cron: "23 18 * * 0"
+  workflow_dispatch:
+
+permissions:
+  contents: read
 
 jobs:
   build:
     runs-on: ubuntu-latest
 
     steps:
-      - uses: actions/checkout@v2
-      - name: set up JDK 1.8
-        uses: actions/setup-java@v1
+      - uses: actions/checkout@v4
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
         with:
-          java-version: 1.8
+          distribution: temurin
+          java-version: "17"
+      - name: Install Android 30 SDK
+        uses: android-actions/setup-android@be39fa834029ff78f1a44aa3bb0819b8fc2bd8fd # v4.0.4
+        with:
+          cmdline-tools-version: "11076708"
+          packages: platform-tools platforms;android-30 build-tools;30.0.3
       - name: Build with Gradle
         working-directory: Android
-        run: ./gradlew testDebug
+        run: ./gradlew testDebug assembleDebug
