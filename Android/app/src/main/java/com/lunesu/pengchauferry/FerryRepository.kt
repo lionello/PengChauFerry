@@ -47,7 +47,7 @@ open class FerryRepository(private val db: DbOpenHelper) {
         return false
     }
 
-    open suspend fun refresh() = withContext(Dispatchers.IO) {
+    open suspend fun refresh(): Unit = withContext(Dispatchers.IO) {
         refreshLock.withLock {
             try {
                 refreshFromSource()
