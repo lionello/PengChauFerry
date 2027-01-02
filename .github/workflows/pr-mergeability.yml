@@ -1,8 +1,6 @@
 name: PR mergeability
 
 on:
-  pull_request_target:
-    types: [opened, reopened, synchronize, edited, ready_for_review]
   push:
     branches: [master]
   workflow_dispatch:
@@ -16,15 +14,13 @@ jobs:
     timeout-minutes: 2
     env:
       GH_TOKEN: ${{ github.token }}
-      PR_NUMBER: ${{ github.event.pull_request.number }}
     steps:
       - name: Check GitHub's mergeability status
         run: |
           set -euo pipefail
           # Query the API only. The workflow never checks out code from a PR.
           for attempt in 1 2 3; do
-            open_prs="$(gh pr list --repo "$GITHUB_REPOSITORY" --state open --limit 500 --json number,mergeable,url)"
-            prs="$(jq --arg number "$PR_NUMBER" '[.[] | select($number == "" or (.number | tostring) == $number)]' <<< "$open_prs")"
+            prs="$(gh pr list --repo "$GITHUB_REPOSITORY" --state open --limit 500 --json number,mergeable,url)"
             conflicts="$(jq -r '.[] | select(.mergeable == "CONFLICTING") | "#\(.number) \(.url)"' <<< "$prs")"
             if [[ -n "$conflicts" ]]; then
               printf 'Open PRs with merge conflicts:\n%s\n' "$conflicts"
