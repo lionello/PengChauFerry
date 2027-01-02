@@ -17,6 +17,7 @@ public struct Ferry: Codable {
     let fare: String
     let via: FerryPier?
     var nextDay: Bool? = nil
+    var note: String? = nil
 
     var endTime: LocalTime {
         get { time.plus(seconds: dur) }

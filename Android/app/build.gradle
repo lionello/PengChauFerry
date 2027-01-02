@@ -69,6 +69,8 @@ android {
     }
     productFlavors {
     }
+    sourceSets.main.assets.srcDir rootProject.file("../Timetable")
+    sourceSets.test.resources.srcDir rootProject.file("../Timetable")
     testOptions {
         unitTests.returnDefaultValues = true
     }

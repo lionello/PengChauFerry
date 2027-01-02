@@ -22,7 +22,7 @@ struct JsonData: Decodable {
         // The JSON file has the duration in minutes, but our Duration type is in seconds; convert it now
         if let ferries = jsonData?.ferries {
             jsonData!.ferries = ferries.map { f in
-                Ferry(time: f.time, from: f.from, to: f.to, dur: f.dur*60, days: f.days, fare: f.fare, via: f.via)
+                Ferry(time: f.time, from: f.from, to: f.to, dur: f.dur*60, days: f.days, fare: f.fare, via: f.via, nextDay: f.nextDay, note: f.note)
             }
         }
         return jsonData

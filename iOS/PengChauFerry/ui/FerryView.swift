@@ -40,8 +40,14 @@ struct FerryView: View {
     static let PIERS: [FerryPier] = [
         .Central,
         .PengChau,
+        .PengChauPublic,
         .DiscoveryBay,
-        .MuiWo
+        .TrappistMonastery,
+        .MuiWo,
+        .MuiWoLanding,
+        .ChiMaWan,
+        .CheungChau,
+        .HeiLingChau
     ]
 
     private var localizedDay: String {
@@ -116,6 +122,7 @@ struct FerryView: View {
                         }
                         .padding()
                     }
+                    .accessibility(identifier: "departure-pier")
                     .background(Color.white)
                     .cornerRadius(7)
                 }//VStack

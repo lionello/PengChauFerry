@@ -24,7 +24,8 @@ class FerryPierTest: XCTestCase {
     }
 
     func testNearest() {
-        XCTAssertEqual(FerryPier.PengChau, FerryPier.findNearest(latitude: 22.279, longitude: 114.046))
+        XCTAssertEqual(FerryPier.PengChau, FerryPier.findNearest(latitude: 22.28458, longitude: 114.03711))
+        XCTAssertEqual(FerryPier.PengChauPublic, FerryPier.findNearest(latitude: 22.28425, longitude: 114.03794))
         XCTAssertEqual(FerryPier.Central, FerryPier.findNearest(latitude: 22.286, longitude: 114.161))
     }
 

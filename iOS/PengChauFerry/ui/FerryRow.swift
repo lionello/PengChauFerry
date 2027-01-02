@@ -21,7 +21,7 @@ struct FerryRow: View {
     var selected: Bool
 
     private var company: FerryPier {
-        ferry.to != .PengChau ? ferry.to : ferry.from
+        [.PengChau, .PengChauPublic].contains(ferry.to) ? ferry.from : ferry.to
     }
 
     private var dest: LocalizedStringKey {
@@ -43,6 +43,8 @@ struct FerryRow: View {
 
     static let COLORS: [FerryPier: Color] = [
         .Central: Color("colorHKKF"),
+        .PengChauPublic: Color("colorKaito"),
+        .MuiWoLanding: Color("colorKaito"),
         .TrappistMonastery: Color("colorKaito"),
         .DiscoveryBay: Color("colorKaito"),
         .MuiWo: Color("colorNWFF"),
@@ -50,6 +52,12 @@ struct FerryRow: View {
         .ChiMaWan: Color("colorNWFF"),
         .HeiLingChau: Color("colorHKKF")
     ]
+
+    private var note: LocalizedStringKey? {
+        if let note = ferry.note { return LocalizedStringKey(note) }
+        if ferry.from == .HeiLingChau || ferry.to == .HeiLingChau { return "restricted_access" }
+        return nil
+    }
 
     var body: some View {
         HStack(alignment: .firstTextBaseline) {
@@ -59,7 +67,7 @@ struct FerryRow: View {
                     Text("\(ferry.time.toString(FerryRow.uiFormatter)) - \(ferry.endTime.toString(FerryRow.uiFormatter))")
                         .font(.subheadline)
                         .fontWeight(.semibold)
-                    if (mins >= 0 && mins < 60) || selected {
+                    if ferry.note == nil && ((mins >= 0 && mins < 60) || selected) {
                         Text("in \(mins) mins")
                             .foregroundColor(.red)
                             .font(.subheadline)
@@ -75,6 +83,9 @@ struct FerryRow: View {
                     .font(.subheadline)
                     .lineLimit(1)
                     .truncationMode(.tail)
+                if let note {
+                    Text(note).font(.caption).foregroundColor(.secondary)
+                }
             }
         }
         .padding([.top, .bottom], 4)

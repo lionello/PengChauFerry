@@ -5,11 +5,13 @@ on:
     branches: [master]
     paths:
       - "Android/**"
+      - "Timetable/**"
       - ".github/workflows/android.yml"
   pull_request:
     branches: [master]
     paths:
       - "Android/**"
+      - "Timetable/**"
       - ".github/workflows/android.yml"
   schedule:
     - cron: "23 18 * * 0"

@@ -14,7 +14,12 @@
     <string name="nextTime">仲有%d分鐘</string>
 
     <string name="Central">中環</string>
-    <string name="PengChau">坪洲</string>
+    <string name="PengChau">坪洲渡輪碼頭</string>
+    <string name="PengChauPublic">坪洲公眾碼頭</string>
+    <string name="MuiWoLanding">梅窩登岸梯級</string>
+    <string name="school_days_only">只限上課日 · 請向營辦商確認</string>
+    <string name="confirm_evening">晚間特別班次 · 請向營辦商確認</string>
+    <string name="restricted_access">喜靈洲只限獲授權人士進入</string>
     <string name="TrappistMonastery">聖母神樂院</string>
     <string name="DiscoveryBay">愉景灣稔樹灣</string>
     <string name="MuiWo">梅窩</string>

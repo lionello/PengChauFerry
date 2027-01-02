@@ -47,7 +47,9 @@ final class FerryViewModel: ObservableObject {
 
     private func updateState(from: FerryPier, dow: FerryDay, autoRefresh: Bool, filtered: Bool) {
         let yesterday = Calendar.autoupdatingCurrent.date(byAdding: .day, value: -1, to: _time)!
-        var ferries = ferryRepository.getFerries(from: from, dow: dow, previousDay: getDay(date: yesterday.toLocalDate()))
+        let previousDate = yesterday.toLocalDate()
+        var ferries = ferryRepository.getFerries(from: from, date: today, previousDate: previousDate,
+                                                day: dow, previousDay: getDay(date: previousDate))
         if filtered {
             let now = _time.toLocalTime()
             ferries = ferries.filter { $0.time >= now }
