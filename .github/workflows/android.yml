@@ -29,11 +29,11 @@ jobs:
         with:
           distribution: temurin
           java-version: "17"
-      - name: Install Android 30 SDK
+      - name: Install Android 36 SDK
         uses: android-actions/setup-android@be39fa834029ff78f1a44aa3bb0819b8fc2bd8fd # v4.0.4
         with:
           cmdline-tools-version: "11076708"
-          packages: platform-tools platforms;android-30 build-tools;30.0.3
+          packages: platform-tools platforms;android-36 build-tools;35.0.0
       - name: Build with Gradle
         working-directory: Android
-        run: ./gradlew testDebug assembleDebug
+        run: ./gradlew testDebug assembleDebug bundleRelease assembleDebugAndroidTest

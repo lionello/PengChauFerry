@@ -1,8 +1,8 @@
 package com.lunesu.pengchauferry
 
-import android.content.Context
 import android.os.Build
 import android.util.Log
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.delay
 import org.joda.time.LocalTime
 import org.joda.time.format.DateTimeFormatterBuilder
@@ -25,17 +25,14 @@ object Utils {
         while (true) {
             try {
                 return f()
+            } catch (e: CancellationException) {
+                throw e
             } catch (e: Exception) {
                 Log.e(TAG, "retry $retries failed", e)
                 if (++retries > max) throw e
             }
             delay(millis * retries)
         }
-    }
-
-    fun jsoupLoad(context: Context, asset: String): Document {
-        val inputStream = context.assets.open(asset)
-        return Jsoup.parse(inputStream, "utf-8", "https://example.com")
     }
 
     suspend fun retryJsoupGet(url: String): Document {

@@ -20,7 +20,7 @@ class FerrySourceTest {
             val url = server.url("/schedule").toString()
 
             val first = fetchFerrySource(url, null)!!
-            assertEquals("Original", first.document?.title())
+            assertEquals("<title>Original</title>", first.body?.toString(Charsets.UTF_8))
             assertNull(server.takeRequest().getHeader("If-None-Match"))
 
             assertNull(fetchFerrySource(url, first.source))
@@ -29,9 +29,9 @@ class FerrySourceTest {
             assertEquals(lastModified, conditional.getHeader("If-Modified-Since"))
 
             val identical = fetchFerrySource(url, first.source)!!
-            assertNull(identical.document)
+            assertNull(identical.body)
             assertEquals(newTag, identical.source.etag)
-            assertEquals("Updated", fetchFerrySource(url, identical.source)?.document?.title())
+            assertEquals("<title>Updated</title>", fetchFerrySource(url, identical.source)?.body?.toString(Charsets.UTF_8))
         }
     }
 

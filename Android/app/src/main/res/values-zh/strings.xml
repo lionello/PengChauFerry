@@ -27,7 +27,7 @@
     <string name="ferry_to">往%s</string>
     <string name="title">坪洲渡輪 (%s)</string>
     <string name="my_location">我的位置</string>
-    <string name="ferry_to_via">往%s 經%s</string>
+    <string name="ferry_to_via">往%1$s 經%2$s</string>
     <string name="depart_from">起點</string>
     <string name="x_min">~%d分鐘</string>
     <string name="rate_the_app">意見…</string>

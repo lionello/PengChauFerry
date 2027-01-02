@@ -38,7 +38,7 @@
     <string name="title">Peng Chau Ferries (%s)</string>
     <string name="ferry_fare" translatable="false">$%s</string>
     <string name="my_location">My Location</string>
-    <string name="ferry_to_via">to %s via %s</string>
+    <string name="ferry_to_via">to %1$s via %2$s</string>
     <string name="depart_from">Depart from</string>
     <string name="x_min">~%d min</string>
     <string name="rate_the_app">Rate the app…</string>
