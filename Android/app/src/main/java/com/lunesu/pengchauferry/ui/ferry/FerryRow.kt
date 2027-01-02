@@ -11,5 +11,6 @@ class FerryRow(view: View) : RecyclerView.ViewHolder(view) {
     val textViewTime: TextView = itemView.findViewById(R.id.textView_time)
     val textViewDest: TextView = itemView.findViewById(R.id.textView_dest)
     val textViewWarn: TextView = itemView.findViewById(R.id.textView_warn)
+    val textViewNote: TextView = itemView.findViewById(R.id.textView_note)
     val textViewFare: TextView = itemView.findViewById(R.id.textView_fare)
 }

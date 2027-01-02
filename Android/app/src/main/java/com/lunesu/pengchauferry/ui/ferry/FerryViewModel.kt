@@ -68,7 +68,7 @@ class FerryViewModel(
             || shouldRefresh(Preferences(getApplication()).lastRefresh)
 
     private fun updateState(from: FerryPier, dow: FerryDay, autoRefresh: Boolean, filtered: Boolean) {
-        var ferries = ferryRepository.getFerries(from, dow, getDay(today.minusDays(1)))
+        var ferries = ferryRepository.getFerries(from, today, dow, getDay(today.minusDays(1)))
         if (filtered) {
             val now = _time.value!!.toLocalTime()
             ferries = ferries.filter { it.time >= now }

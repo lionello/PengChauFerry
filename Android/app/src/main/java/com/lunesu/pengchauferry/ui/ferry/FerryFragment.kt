@@ -32,8 +32,14 @@ class FerryFragment : Fragment(), AdapterView.OnItemSelectedListener {
         val PIERS = arrayOf(
             FerryPier.Central,
             FerryPier.PengChau,
+            FerryPier.PengChauPublic,
             FerryPier.DiscoveryBay,
-            FerryPier.MuiWo
+            FerryPier.TrappistMonastery,
+            FerryPier.MuiWo,
+            FerryPier.MuiWoLanding,
+            FerryPier.ChiMaWan,
+            FerryPier.CheungChau,
+            FerryPier.HeiLingChau
         )
     }
 
@@ -155,6 +161,8 @@ class FerryFragment : Fragment(), AdapterView.OnItemSelectedListener {
             val COLORS = mapOf(
                 FerryPier.Central to R.color.colorHKKF,
 //                FerryPier.PengChau to R.color.colorHKKF,
+                FerryPier.PengChauPublic to R.color.colorKaito,
+                FerryPier.MuiWoLanding to R.color.colorKaito,
                 FerryPier.TrappistMonastery to R.color.colorKaito,
                 FerryPier.DiscoveryBay to R.color.colorKaito,
                 FerryPier.MuiWo to R.color.colorNWFF,
@@ -190,7 +198,7 @@ class FerryFragment : Fragment(), AdapterView.OnItemSelectedListener {
             val now = now()
 
             val minutes = Minutes.minutesBetween(now, ferry.time).minutes
-            if (minutes in 0..59 || position == selected) {
+            if (ferry.note == null && (minutes in 0..59 || position == selected)) {
                 holder.textViewWarn.text = holder.context.getString(R.string.nextTime, minutes)
             } else {
                 holder.textViewWarn.text = null
@@ -201,6 +209,15 @@ class FerryFragment : Fragment(), AdapterView.OnItemSelectedListener {
             } else {
                 holder.itemView.setBackgroundColor(0)
             }
+
+            val note = when {
+                ferry.note == "school_days_only" -> R.string.school_days_only
+                ferry.note == "confirm_evening" -> R.string.confirm_evening
+                ferry.from == FerryPier.HeiLingChau || ferry.to == FerryPier.HeiLingChau -> R.string.restricted_access
+                else -> null
+            }
+            holder.textViewNote.text = note?.let(holder.context::getString)
+            holder.textViewNote.visibility = if (note == null) View.GONE else View.VISIBLE
 
             holder.textViewFare.text = holder.context.getString(R.string.ferry_fare, ferry.fare)
             holder.textViewTime.text = holder.context.getString(R.string.ferry_time,
@@ -213,7 +230,7 @@ class FerryFragment : Fragment(), AdapterView.OnItemSelectedListener {
             } else {
                 holder.textViewDest.text = holder.context.getString(R.string.ferry_to, ferryTo)
             }
-            val company = if (ferry.to != FerryPier.PengChau) ferry.to else ferry.from
+            val company = if (ferry.to !in setOf(FerryPier.PengChau, FerryPier.PengChauPublic)) ferry.to else ferry.from
             holder.textViewDest.setTextColor(ContextCompat.getColor(holder.context, COLORS.getValue(company)))
         }
     }

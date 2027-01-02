@@ -22,10 +22,15 @@
 "Sunday" = "星期日";
 "Holiday" = "假日";
 "Central" = "中環";
-"PengChau" = "坪洲";
 "TrappistMonastery" = "聖母神樂院";
 "DiscoveryBay" = "愉景灣稔樹灣";
 "MuiWo" = "梅窩";
 "CheungChau" = "長洲";
 "ChiMaWan" = "芝麻灣";
 "HeiLingChau" = "喜靈洲";
+"PengChau" = "坪洲渡輪碼頭";
+"PengChauPublic" = "坪洲公眾碼頭";
+"MuiWoLanding" = "梅窩登岸梯級";
+"school_days_only" = "只限上課日 · 請向營辦商確認";
+"confirm_evening" = "晚間特別班次 · 請向營辦商確認";
+"restricted_access" = "喜靈洲只限獲授權人士進入";

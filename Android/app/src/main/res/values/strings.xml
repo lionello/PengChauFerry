@@ -14,7 +14,12 @@
     <string name="nextTime">in %d min</string>
 
     <string name="Central">Central</string>
-    <string name="PengChau">Peng Chau</string>
+    <string name="PengChau">Peng Chau Ferry Pier</string>
+    <string name="PengChauPublic">Peng Chau Public Pier</string>
+    <string name="MuiWoLanding">Mui Wo Landing Steps</string>
+    <string name="school_days_only">School days only · confirm with operator</string>
+    <string name="confirm_evening">Evening special · confirm with operator</string>
+    <string name="restricted_access">Hei Ling Chau access is restricted</string>
     <string name="TrappistMonastery">Trappist Monastery</string>
     <string name="DiscoveryBay">Discovery Bay</string>
     <string name="MuiWo">Mui Wo</string>
@@ -23,7 +28,9 @@
     <string name="HeiLingChau">Hei Ling Chau</string>
 
     <string name="Central2" translatable="false">中環 Central</string>
-    <string name="PengChau2" translatable="false">坪洲 Peng Chau</string>
+    <string name="PengChau2" translatable="false">坪洲渡輪碼頭 Peng Chau Ferry Pier</string>
+    <string name="PengChauPublic2" translatable="false">坪洲公眾碼頭 Peng Chau Public Pier</string>
+    <string name="MuiWoLanding2" translatable="false">梅窩登岸梯級 Mui Wo Landing Steps</string>
     <string name="TrappistMonastery2" translatable="false">聖母神樂院 Trappist Monastery</string>
     <string name="DiscoveryBay2" translatable="false">愉景灣稔樹灣 Discovery Bay</string>
     <string name="MuiWo2" translatable="false">梅窩 Mui Wo</string>

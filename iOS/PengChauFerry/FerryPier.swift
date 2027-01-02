@@ -11,21 +11,25 @@ import Foundation
 public enum FerryPier: String, Codable {
     case Central
     case PengChau
+    case PengChauPublic
     case TrappistMonastery
     case DiscoveryBay
     case MuiWo
+    case MuiWoLanding
     case CheungChau
     case ChiMaWan
     case HeiLingChau
 
-    static let ENUMS = [Central, PengChau, TrappistMonastery, DiscoveryBay, MuiWo, CheungChau, ChiMaWan, HeiLingChau]
+    static let ENUMS = [Central, PengChau, PengChauPublic, TrappistMonastery, DiscoveryBay, MuiWo, MuiWoLanding, CheungChau, ChiMaWan, HeiLingChau]
 
     static let COORDS: [FerryPier: Coordinate] = [
         .Central: Coordinate(latitude: 22.2871, longitude: 114.1602),
-        .PengChau: Coordinate(latitude: 22.2846, longitude: 114.0379),
+        .PengChau: Coordinate(latitude: 22.28458, longitude: 114.03711),
+        .PengChauPublic: Coordinate(latitude: 22.28425, longitude: 114.03794),
         .TrappistMonastery: Coordinate(latitude: 22.2819, longitude: 114.0225),
         .DiscoveryBay: Coordinate(latitude: 22.2937, longitude: 114.0210),
         .MuiWo: Coordinate(latitude: 22.2647, longitude: 114.0019),
+        .MuiWoLanding: Coordinate(latitude: 22.2650, longitude: 114.0020),
         .CheungChau: Coordinate(latitude: 22.2084, longitude: 114.0287),
         .ChiMaWan: Coordinate(latitude: 22.2393, longitude: 113.9995),
         .HeiLingChau: Coordinate(latitude: 22.2579, longitude: 114.0280)

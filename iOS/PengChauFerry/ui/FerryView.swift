@@ -40,8 +40,14 @@ struct FerryView: View {
     static let PIERS: [FerryPier] = [
         .Central,
         .PengChau,
+        .PengChauPublic,
         .DiscoveryBay,
-        .MuiWo
+        .TrappistMonastery,
+        .MuiWo,
+        .MuiWoLanding,
+        .ChiMaWan,
+        .CheungChau,
+        .HeiLingChau
     ]
 
     private var localizedDay: String {

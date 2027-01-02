@@ -7,6 +7,8 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+        A77100110000000000000001 /* PublicTimetable.swift in Sources */ = {isa = PBXBuildFile; fileRef = A77100110000000000000002 /* PublicTimetable.swift */; };
+        A77100110000000000000003 /* public-timetable-v1.json in Resources */ = {isa = PBXBuildFile; fileRef = A77100110000000000000004 /* public-timetable-v1.json */; };
 		DD0EFEF82B02053400B29BA0 /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD0EFEF72B02053400B29BA0 /* Constants.swift */; };
 		DD22AC0124D683E500B525E7 /* FerryDaoTest.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD22AC0024D683E500B525E7 /* FerryDaoTest.swift */; };
 		DD358B0F241CCA31003C8A42 /* PullToRefresh.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD358B0E241CCA31003C8A42 /* PullToRefresh.swift */; };
@@ -70,6 +72,8 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+        A77100110000000000000002 /* PublicTimetable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PublicTimetable.swift; sourceTree = "<group>"; };
+        A77100110000000000000004 /* public-timetable-v1.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "../../Timetable/public-timetable-v1.json"; sourceTree = "<group>"; };
 		DD0EFEF72B02053400B29BA0 /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
 		DD22AC0024D683E500B525E7 /* FerryDaoTest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FerryDaoTest.swift; sourceTree = "<group>"; };
 		DD358B0E241CCA31003C8A42 /* PullToRefresh.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PullToRefresh.swift; sourceTree = "<group>"; };
@@ -172,6 +176,8 @@
 		DD41A8DC2414BDC100F38991 /* PengChauFerry */ = {
 			isa = PBXGroup;
 			children = (
+				A77100110000000000000002 /* PublicTimetable.swift */,
+				A77100110000000000000004 /* public-timetable-v1.json */,
 				DDBE86E82415235900BA2C8E /* db.json */,
 				B8E8BF120000000000000002 /* PrivacyInfo.xcprivacy */,
 				DD41A8EB2414BDC300F38991 /* Info.plist */,
@@ -370,6 +376,7 @@
 				DD41A8EA2414BDC300F38991 /* LaunchScreen.storyboard in Resources */,
 				DD41A8E72414BDC300F38991 /* Preview Assets.xcassets in Resources */,
 				DD41A8E42414BDC300F38991 /* Assets.xcassets in Resources */,
+				A77100110000000000000003 /* public-timetable-v1.json in Resources */,
 				DDBE86E92415235900BA2C8E /* db.json in Resources */,
 				B8E8BF120000000000000001 /* PrivacyInfo.xcprivacy in Resources */,
 			);
@@ -436,6 +443,7 @@
 				DD41A9222414BE0E00F38991 /* FerryViewModel.swift in Sources */,
 				DD41A92E2414BE0E00F38991 /* FerryRepository.swift in Sources */,
 				DD41A92A2414BE0E00F38991 /* JsonFetcher.swift in Sources */,
+				A77100110000000000000001 /* PublicTimetable.swift in Sources */,
 				A05C10CA0000000000000003 /* TransportDepartmentTimetable.swift in Sources */,
 				A05C10CA0000000000000001 /* ConditionalSource.swift in Sources */,
 				DD6EEF1C24414D6900ADD3E6 /* Preferences.swift in Sources */,

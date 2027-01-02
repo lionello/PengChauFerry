@@ -21,7 +21,8 @@ class FerryPierTest {
 
     @Test
     fun testNearest() {
-        assertEquals(FerryPier.PengChau, FerryPier.findNearest(22.279, 114.046))
+        assertEquals(FerryPier.PengChau, FerryPier.findNearest(22.28458, 114.03711))
+        assertEquals(FerryPier.PengChauPublic, FerryPier.findNearest(22.28425, 114.03794))
         assertEquals(FerryPier.Central, FerryPier.findNearest(22.286, 114.161))
     }
 

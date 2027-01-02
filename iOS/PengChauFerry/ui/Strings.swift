@@ -11,7 +11,9 @@ import SwiftUI
 class Strings {
     static let PIERS: [FerryPier?:LocalizedStringKey] = [
         .Central: "中環 Central",
-        .PengChau: "坪洲 Peng Chau",
+        .PengChau: "坪洲渡輪碼頭 Peng Chau Ferry Pier",
+        .PengChauPublic: "坪洲公眾碼頭 Peng Chau Public Pier",
+        .MuiWoLanding: "梅窩登岸梯級 Mui Wo Landing Steps",
         .TrappistMonastery: "聖母神樂院 Trappist Monastery",
         .DiscoveryBay: "愉景灣 Discovery Bay",
         .MuiWo: "梅窩 Mui Wo",

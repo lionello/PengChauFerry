@@ -15,7 +15,13 @@ class StringsTest {
     fun testPiers() {
         val nonAscii = Regex("[^a-zA-Z]")
         for (pier in FerryPier.ENUMS) {
-            assertEquals(pier.toString(), appContext.getString(Strings.PIERS.getValue(pier)).replace(nonAscii, ""))
+            val label = when (pier) {
+                FerryPier.PengChau -> "PengChauFerryPier"
+                FerryPier.PengChauPublic -> "PengChauPublicPier"
+                FerryPier.MuiWoLanding -> "MuiWoLandingSteps"
+                else -> pier.toString()
+            }
+            assertEquals(label, appContext.getString(Strings.PIERS.getValue(pier)).replace(nonAscii, ""))
         }
     }
 

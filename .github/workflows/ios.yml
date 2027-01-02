@@ -5,11 +5,13 @@ on:
     branches: [master]
     paths:
       - "iOS/**"
+      - "Timetable/**"
       - ".github/workflows/ios.yml"
   pull_request:
     branches: [master]
     paths:
       - "iOS/**"
+      - "Timetable/**"
       - ".github/workflows/ios.yml"
   schedule:
     - cron: "23 18 * * 0"

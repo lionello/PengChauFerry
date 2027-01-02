@@ -6,3 +6,9 @@
   Copyright © 2020 Lionello Lunesu. All rights reserved.
 */
 "起點 DEPART FROM" = "DEPART FROM";
+"PengChau" = "Peng Chau Ferry Pier";
+"PengChauPublic" = "Peng Chau Public Pier";
+"MuiWoLanding" = "Mui Wo Landing Steps";
+"school_days_only" = "School days only · confirm with operator";
+"confirm_evening" = "Evening special · confirm with operator";
+"restricted_access" = "Hei Ling Chau access is restricted";
