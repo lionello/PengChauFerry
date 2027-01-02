@@ -18,7 +18,7 @@ class Preferences(context: Context) {
         set(value) = shared.edit().putString(LANGUAGE_PREF, value).apply()
 
     var lastRefresh: LocalDateTime?
-        get() = shared.getString(LAST_REFRESH_PREF, null)?.let { LocalDateTime.parse(it) }
+        get() = shared?.getString(LAST_REFRESH_PREF, null)?.let { LocalDateTime.parse(it) }
         set(value) { shared?.run { edit().putString(LAST_REFRESH_PREF, value?.toString()).apply() } }
 
 }
