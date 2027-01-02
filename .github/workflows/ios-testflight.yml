@@ -1,0 +1,60 @@
+name: iOS TestFlight
+
+on:
+  pull_request:
+    branches: [master]
+    paths:
+      - ".github/workflows/ios-testflight.yml"
+      - "iOS/ci/testflight.sh"
+      - "iOS/PengChauFerry/PrivacyInfo.xcprivacy"
+      - "iOS/PengChauFerry.xcodeproj/**"
+  workflow_dispatch:
+    inputs:
+      upload:
+        description: Upload a signed build to App Store Connect for TestFlight
+        type: boolean
+        default: false
+      version:
+        description: App Store marketing version (required for upload)
+        type: string
+      build_number:
+        description: App Store build number (required for upload)
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  archive:
+    if: ${{ github.event_name == 'pull_request' || !inputs.upload }}
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build and verify an unsigned iOS archive
+        run: bash iOS/ci/testflight.sh archive
+      - uses: actions/upload-artifact@v4
+        with:
+          name: PengChauFerry-unsigned-xcarchive
+          path: ${{ runner.temp }}/PengChauFerry-unsigned.zip
+          if-no-files-found: error
+
+  upload:
+    if: ${{ github.event_name == 'workflow_dispatch' && inputs.upload && github.ref == 'refs/heads/master' }}
+    runs-on: macos-latest
+    environment: testflight
+    concurrency:
+      group: ios-testflight
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+      - name: Sign, export, and upload to App Store Connect
+        env:
+          IOS_VERSION: ${{ inputs.version }}
+          IOS_BUILD_NUMBER: ${{ inputs.build_number }}
+          IOS_CERTIFICATE_BASE64: ${{ secrets.IOS_CERTIFICATE_BASE64 }}
+          IOS_CERTIFICATE_PASSWORD: ${{ secrets.IOS_CERTIFICATE_PASSWORD }}
+          IOS_PROVISIONING_PROFILE_BASE64: ${{ secrets.IOS_PROVISIONING_PROFILE_BASE64 }}
+          ASC_PRIVATE_KEY: ${{ secrets.ASC_PRIVATE_KEY }}
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+        run: bash iOS/ci/testflight.sh upload
