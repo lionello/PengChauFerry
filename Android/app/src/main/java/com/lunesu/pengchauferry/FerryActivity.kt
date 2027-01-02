@@ -10,6 +10,7 @@ import android.os.Build
 import android.os.Bundle
 import android.view.Menu
 import android.view.MenuItem
+import android.view.View
 import android.widget.Toast
 import androidx.activity.viewModels
 import androidx.appcompat.app.AppCompatActivity
@@ -57,7 +58,7 @@ class FerryActivity : AppCompatActivity() {
         setContentView(R.layout.ferry_activity)
         if (Build.VERSION.SDK_INT >= 35) {
             WindowCompat.setDecorFitsSystemWindows(window, false)
-            val root = findViewById<android.view.View>(androidx.appcompat.R.id.action_bar_root)
+            val root = findViewById<View>(androidx.appcompat.R.id.action_bar_root)
             ViewCompat.setOnApplyWindowInsetsListener(root) { view, insets ->
                 val safe = insets.getInsets(WindowInsetsCompat.Type.systemBars() or WindowInsetsCompat.Type.displayCutout())
                 view.setPadding(safe.left, safe.top, safe.right, safe.bottom)

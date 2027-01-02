@@ -9,7 +9,7 @@ internal object HongKongHolidayFetcher {
     private val format = ISODateTimeFormat.basicDate()
 
     fun parse(body: ByteArray): List<LocalDate> {
-        val calendars = JSONObject(body.toString(Charsets.UTF_8)).getJSONArray("vcalendar")
+        val calendars = JSONObject(body.toString(Charsets.UTF_8).removePrefix("\uFEFF")).getJSONArray("vcalendar")
         val dates = buildSet {
             for (index in 0 until calendars.length()) {
                 val events = calendars.getJSONObject(index).getJSONArray("vevent")

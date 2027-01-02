@@ -3,119 +3,55 @@
         {
             "days": 63,
             "dur": 27,
-            "fare": "36.9",
-            "from": "PengChau",
-            "time": "00:30:00.000",
-            "to": "Central"
-        },
-        {
-            "days": 63,
-            "dur": 27,
-            "fare": "36.9",
-            "from": "PengChau",
-            "time": "03:40:00.000",
-            "to": "Central"
-        },
-        {
-            "days": 63,
-            "dur": 27,
-            "fare": "36.9",
-            "from": "PengChau",
+            "fare": "31.9",
+            "from": "Central",
             "time": "03:00:00.000",
-            "to": "Central"
-        },
-        {
-            "days": 63,
-            "dur": 40,
-            "fare": "19.8",
-            "from": "PengChau",
-            "time": "05:30:00.000",
-            "to": "Central"
-        },
-        {
-            "days": 63,
-            "dur": 40,
-            "fare": "19.8",
-            "from": "Central",
-            "time": "07:00:00.000",
             "to": "PengChau"
         },
         {
             "days": 63,
-            "dur": 40,
-            "fare": "19.8",
+            "dur": 27,
+            "fare": "31.9",
             "from": "Central",
-            "time": "06:15:00.000",
+            "time": "07:10:00.000",
             "to": "PengChau"
         },
         {
             "days": 63,
-            "dur": 40,
-            "fare": "19.8",
+            "dur": 27,
+            "fare": "31.9",
             "from": "Central",
             "time": "07:40:00.000",
             "to": "PengChau"
         },
         {
             "days": 63,
-            "dur": 40,
-            "fare": "19.8",
-            "from": "Central",
-            "time": "07:00:00.000",
-            "to": "PengChau"
-        },
-        {
-            "days": 63,
             "dur": 27,
-            "fare": "36.9",
-            "from": "PengChau",
+            "fare": "31.9",
+            "from": "Central",
             "time": "08:00:00.000",
-            "to": "Central"
+            "to": "PengChau"
         },
         {
             "days": 63,
             "dur": 27,
-            "fare": "36.9",
-            "from": "PengChau",
-            "time": "07:25:00.000",
-            "to": "Central"
-        },
-        {
-            "days": 63,
-            "dur": 40,
-            "fare": "19.8",
-            "from": "PengChau",
+            "fare": "31.9",
+            "from": "Central",
             "time": "08:30:00.000",
-            "to": "Central"
-        },
-        {
-            "days": 63,
-            "dur": 40,
-            "fare": "19.8",
-            "from": "PengChau",
-            "time": "07:45:00.000",
-            "to": "Central"
+            "to": "PengChau"
         },
         {
             "days": 63,
             "dur": 27,
-            "fare": "36.9",
+            "fare": "31.9",
             "from": "Central",
             "time": "09:15:00.000",
             "to": "PengChau"
         },
         {
             "days": 63,
-            "dur": 40,
-            "fare": "19.8",
-            "from": "Central",
-            "time": "08:20:00.000",
-            "to": "PengChau"
-        },
-        {
-            "days": 63,
-            "dur": 40,
-            "fare": "19.8",
+            "dur": 27,
+            "fare": "31.9",
             "from": "Central",
             "time": "10:00:00.000",
             "to": "PengChau"
@@ -123,127 +59,63 @@
         {
             "days": 63,
             "dur": 27,
-            "fare": "36.9",
+            "fare": "31.9",
             "from": "Central",
-            "time": "08:35:00.000",
-            "to": "PengChau"
-        },
-        {
-            "days": 63,
-            "dur": 27,
-            "fare": "36.9",
-            "from": "PengChau",
             "time": "10:45:00.000",
-            "to": "Central"
+            "to": "PengChau"
         },
         {
             "days": 63,
-            "dur": 40,
-            "fare": "19.8",
-            "from": "PengChau",
-            "time": "09:15:00.000",
-            "to": "Central"
-        },
-        {
-            "days": 63,
-            "dur": 40,
-            "fare": "19.8",
-            "from": "PengChau",
+            "dur": 27,
+            "fare": "31.9",
+            "from": "Central",
             "time": "11:30:00.000",
-            "to": "Central"
+            "to": "PengChau"
         },
         {
             "days": 63,
             "dur": 27,
-            "fare": "36.9",
-            "from": "PengChau",
-            "time": "10:00:00.000",
-            "to": "Central"
-        },
-        {
-            "days": 63,
-            "dur": 27,
-            "fare": "36.9",
+            "fare": "31.9",
             "from": "Central",
             "time": "12:15:00.000",
             "to": "PengChau"
         },
         {
             "days": 63,
-            "dur": 40,
-            "fare": "19.8",
+            "dur": 27,
+            "fare": "31.9",
             "from": "Central",
-            "time": "10:45:00.000",
-            "to": "PengChau"
-        },
-        {
-            "days": 63,
-            "dur": 40,
-            "fare": "19.8",
-            "from": "Central",
-            "time": "13:00:00.000",
+            "time": "13:10:00.000",
             "to": "PengChau"
         },
         {
             "days": 63,
             "dur": 27,
-            "fare": "36.9",
+            "fare": "31.9",
             "from": "Central",
-            "time": "11:30:00.000",
-            "to": "PengChau"
-        },
-        {
-            "days": 63,
-            "dur": 27,
-            "fare": "36.9",
-            "from": "PengChau",
             "time": "13:45:00.000",
-            "to": "Central"
+            "to": "PengChau"
         },
         {
             "days": 63,
-            "dur": 40,
-            "fare": "19.8",
-            "from": "PengChau",
-            "time": "12:15:00.000",
-            "to": "Central"
-        },
-        {
-            "days": 63,
-            "dur": 40,
-            "fare": "19.8",
-            "from": "PengChau",
+            "dur": 27,
+            "fare": "31.9",
+            "from": "Central",
             "time": "14:30:00.000",
-            "to": "Central"
+            "to": "PengChau"
         },
         {
             "days": 63,
             "dur": 27,
-            "fare": "36.9",
-            "from": "PengChau",
-            "time": "13:00:00.000",
-            "to": "Central"
-        },
-        {
-            "days": 63,
-            "dur": 27,
-            "fare": "36.9",
+            "fare": "31.9",
             "from": "Central",
             "time": "15:15:00.000",
             "to": "PengChau"
         },
         {
             "days": 63,
-            "dur": 40,
-            "fare": "19.8",
-            "from": "Central",
-            "time": "13:45:00.000",
-            "to": "PengChau"
-        },
-        {
-            "days": 63,
-            "dur": 40,
-            "fare": "19.8",
+            "dur": 27,
+            "fare": "31.9",
             "from": "Central",
             "time": "16:10:00.000",
             "to": "PengChau"
@@ -251,63 +123,31 @@
         {
             "days": 63,
             "dur": 27,
-            "fare": "36.9",
+            "fare": "31.9",
             "from": "Central",
-            "time": "14:30:00.000",
+            "time": "16:45:00.000",
             "to": "PengChau"
         },
         {
             "days": 63,
             "dur": 27,
-            "fare": "36.9",
-            "from": "PengChau",
-            "time": "16:45:00.000",
-            "to": "Central"
-        },
-        {
-            "days": 63,
-            "dur": 40,
-            "fare": "19.8",
-            "from": "PengChau",
-            "time": "15:15:00.000",
-            "to": "Central"
-        },
-        {
-            "days": 63,
-            "dur": 40,
-            "fare": "19.8",
-            "from": "PengChau",
+            "fare": "31.9",
+            "from": "Central",
             "time": "17:30:00.000",
-            "to": "Central"
+            "to": "PengChau"
         },
         {
             "days": 63,
             "dur": 27,
-            "fare": "36.9",
-            "from": "PengChau",
-            "time": "16:00:00.000",
-            "to": "Central"
-        },
-        {
-            "days": 63,
-            "dur": 27,
-            "fare": "36.9",
+            "fare": "31.9",
             "from": "Central",
             "time": "18:00:00.000",
             "to": "PengChau"
         },
         {
             "days": 63,
-            "dur": 40,
-            "fare": "19.8",
-            "from": "Central",
-            "time": "16:55:00.000",
-            "to": "PengChau"
-        },
-        {
-            "days": 63,
-            "dur": 40,
-            "fare": "19.8",
+            "dur": 27,
+            "fare": "31.9",
             "from": "Central",
             "time": "18:30:00.000",
             "to": "PengChau"
@@ -315,23 +155,240 @@
         {
             "days": 63,
             "dur": 27,
-            "fare": "36.9",
+            "fare": "31.9",
             "from": "Central",
-            "time": "17:25:00.000",
+            "time": "19:00:00.000",
             "to": "PengChau"
         },
         {
             "days": 63,
-            "dur": 40,
-            "fare": "19.8",
+            "dur": 27,
+            "fare": "31.9",
+            "from": "Central",
+            "time": "19:30:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 63,
+            "dur": 27,
+            "fare": "31.9",
+            "from": "Central",
+            "time": "20:00:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 63,
+            "dur": 27,
+            "fare": "31.9",
+            "from": "Central",
+            "time": "20:30:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 63,
+            "dur": 27,
+            "fare": "31.9",
+            "from": "Central",
+            "time": "21:15:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 63,
+            "dur": 27,
+            "fare": "31.9",
+            "from": "Central",
+            "time": "22:00:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 63,
+            "dur": 27,
+            "fare": "31.9",
+            "from": "Central",
+            "time": "22:45:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 63,
+            "dur": 27,
+            "fare": "31.9",
+            "from": "Central",
+            "time": "23:30:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 63,
+            "dur": 27,
+            "fare": "31.9",
+            "from": "Central",
+            "nextDay": true,
+            "time": "00:30:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 63,
+            "dur": 27,
+            "fare": "31.9",
             "from": "PengChau",
-            "time": "19:00:00.000",
+            "time": "03:40:00.000",
             "to": "Central"
         },
         {
             "days": 63,
-            "dur": 40,
-            "fare": "19.8",
+            "dur": 27,
+            "fare": "31.9",
+            "from": "PengChau",
+            "time": "05:30:00.000",
+            "to": "Central"
+        },
+        {
+            "days": 63,
+            "dur": 27,
+            "fare": "31.9",
+            "from": "PengChau",
+            "time": "06:15:00.000",
+            "to": "Central"
+        },
+        {
+            "days": 63,
+            "dur": 27,
+            "fare": "31.9",
+            "from": "PengChau",
+            "time": "07:00:00.000",
+            "to": "Central"
+        },
+        {
+            "days": 63,
+            "dur": 27,
+            "fare": "31.9",
+            "from": "PengChau",
+            "time": "07:25:00.000",
+            "to": "Central"
+        },
+        {
+            "days": 63,
+            "dur": 27,
+            "fare": "31.9",
+            "from": "PengChau",
+            "time": "07:45:00.000",
+            "to": "Central"
+        },
+        {
+            "days": 63,
+            "dur": 27,
+            "fare": "31.9",
+            "from": "PengChau",
+            "time": "08:20:00.000",
+            "to": "Central"
+        },
+        {
+            "days": 63,
+            "dur": 27,
+            "fare": "31.9",
+            "from": "PengChau",
+            "time": "08:35:00.000",
+            "to": "Central"
+        },
+        {
+            "days": 63,
+            "dur": 27,
+            "fare": "31.9",
+            "from": "PengChau",
+            "time": "09:15:00.000",
+            "to": "Central"
+        },
+        {
+            "days": 63,
+            "dur": 27,
+            "fare": "31.9",
+            "from": "PengChau",
+            "time": "10:00:00.000",
+            "to": "Central"
+        },
+        {
+            "days": 63,
+            "dur": 27,
+            "fare": "31.9",
+            "from": "PengChau",
+            "time": "10:45:00.000",
+            "to": "Central"
+        },
+        {
+            "days": 63,
+            "dur": 27,
+            "fare": "31.9",
+            "from": "PengChau",
+            "time": "11:30:00.000",
+            "to": "Central"
+        },
+        {
+            "days": 63,
+            "dur": 27,
+            "fare": "31.9",
+            "from": "PengChau",
+            "time": "12:15:00.000",
+            "to": "Central"
+        },
+        {
+            "days": 63,
+            "dur": 27,
+            "fare": "31.9",
+            "from": "PengChau",
+            "time": "13:00:00.000",
+            "to": "Central"
+        },
+        {
+            "days": 63,
+            "dur": 27,
+            "fare": "31.9",
+            "from": "PengChau",
+            "time": "13:45:00.000",
+            "to": "Central"
+        },
+        {
+            "days": 63,
+            "dur": 27,
+            "fare": "31.9",
+            "from": "PengChau",
+            "time": "14:30:00.000",
+            "to": "Central"
+        },
+        {
+            "days": 63,
+            "dur": 27,
+            "fare": "31.9",
+            "from": "PengChau",
+            "time": "15:15:00.000",
+            "to": "Central"
+        },
+        {
+            "days": 63,
+            "dur": 27,
+            "fare": "31.9",
+            "from": "PengChau",
+            "time": "16:00:00.000",
+            "to": "Central"
+        },
+        {
+            "days": 63,
+            "dur": 27,
+            "fare": "31.9",
+            "from": "PengChau",
+            "time": "16:55:00.000",
+            "to": "Central"
+        },
+        {
+            "days": 63,
+            "dur": 27,
+            "fare": "31.9",
+            "from": "PengChau",
+            "time": "17:25:00.000",
+            "to": "Central"
+        },
+        {
+            "days": 63,
+            "dur": 27,
+            "fare": "31.9",
             "from": "PengChau",
             "time": "18:15:00.000",
             "to": "Central"
@@ -339,15 +396,7 @@
         {
             "days": 63,
             "dur": 27,
-            "fare": "36.9",
-            "from": "PengChau",
-            "time": "19:30:00.000",
-            "to": "Central"
-        },
-        {
-            "days": 63,
-            "dur": 27,
-            "fare": "36.9",
+            "fare": "31.9",
             "from": "PengChau",
             "time": "18:50:00.000",
             "to": "Central"
@@ -355,63 +404,31 @@
         {
             "days": 63,
             "dur": 27,
-            "fare": "36.9",
-            "from": "Central",
-            "time": "20:00:00.000",
-            "to": "PengChau"
-        },
-        {
-            "days": 63,
-            "dur": 40,
-            "fare": "19.8",
-            "from": "Central",
+            "fare": "31.9",
+            "from": "PengChau",
             "time": "19:45:00.000",
-            "to": "PengChau"
-        },
-        {
-            "days": 63,
-            "dur": 40,
-            "fare": "19.8",
-            "from": "Central",
-            "time": "20:30:00.000",
-            "to": "PengChau"
+            "to": "Central"
         },
         {
             "days": 63,
             "dur": 27,
-            "fare": "36.9",
-            "from": "Central",
+            "fare": "31.9",
+            "from": "PengChau",
             "time": "20:30:00.000",
-            "to": "PengChau"
+            "to": "Central"
         },
         {
             "days": 63,
             "dur": 27,
-            "fare": "36.9",
+            "fare": "31.9",
             "from": "PengChau",
             "time": "21:15:00.000",
             "to": "Central"
         },
         {
             "days": 63,
-            "dur": 40,
-            "fare": "19.8",
-            "from": "PengChau",
-            "time": "21:15:00.000",
-            "to": "Central"
-        },
-        {
-            "days": 63,
-            "dur": 40,
-            "fare": "19.8",
-            "from": "PengChau",
-            "time": "22:00:00.000",
-            "to": "Central"
-        },
-        {
-            "days": 63,
             "dur": 27,
-            "fare": "36.9",
+            "fare": "31.9",
             "from": "PengChau",
             "time": "22:05:00.000",
             "to": "Central"
@@ -419,63 +436,216 @@
         {
             "days": 63,
             "dur": 27,
-            "fare": "36.9",
-            "from": "Central",
+            "fare": "31.9",
+            "from": "PengChau",
             "time": "22:45:00.000",
-            "to": "PengChau"
-        },
-        {
-            "days": 63,
-            "dur": 40,
-            "fare": "19.8",
-            "from": "Central",
-            "time": "22:45:00.000",
-            "to": "PengChau"
-        },
-        {
-            "days": 63,
-            "dur": 40,
-            "fare": "19.8",
-            "from": "Central",
-            "time": "23:30:00.000",
-            "to": "PengChau"
+            "to": "Central"
         },
         {
             "days": 63,
             "dur": 27,
-            "fare": "36.9",
-            "from": "Central",
+            "fare": "31.9",
+            "from": "PengChau",
             "time": "23:30:00.000",
+            "to": "Central"
+        },
+        {
+            "days": 192,
+            "dur": 27,
+            "fare": "46.6",
+            "from": "Central",
+            "time": "03:00:00.000",
             "to": "PengChau"
         },
         {
             "days": 192,
-            "dur": 40,
-            "fare": "28.4",
+            "dur": 27,
+            "fare": "46.6",
             "from": "Central",
+            "time": "07:00:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 192,
+            "dur": 27,
+            "fare": "46.6",
+            "from": "Central",
+            "time": "07:50:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 192,
+            "dur": 27,
+            "fare": "46.6",
+            "from": "Central",
+            "time": "08:40:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 192,
+            "dur": 27,
+            "fare": "46.6",
+            "from": "Central",
+            "time": "09:30:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 192,
+            "dur": 27,
+            "fare": "46.6",
+            "from": "Central",
+            "time": "10:20:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 192,
+            "dur": 27,
+            "fare": "46.6",
+            "from": "Central",
+            "time": "11:05:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 192,
+            "dur": 27,
+            "fare": "46.6",
+            "from": "Central",
+            "time": "12:00:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 192,
+            "dur": 27,
+            "fare": "46.6",
+            "from": "Central",
+            "time": "12:45:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 192,
+            "dur": 27,
+            "fare": "46.6",
+            "from": "Central",
+            "time": "13:40:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 192,
+            "dur": 27,
+            "fare": "46.6",
+            "from": "Central",
+            "time": "14:30:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 192,
+            "dur": 27,
+            "fare": "46.6",
+            "from": "Central",
+            "time": "15:20:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 192,
+            "dur": 27,
+            "fare": "46.6",
+            "from": "Central",
+            "time": "16:10:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 192,
+            "dur": 27,
+            "fare": "46.6",
+            "from": "Central",
+            "time": "17:00:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 192,
+            "dur": 27,
+            "fare": "46.6",
+            "from": "Central",
+            "time": "17:50:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 192,
+            "dur": 27,
+            "fare": "46.6",
+            "from": "Central",
+            "time": "18:40:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 192,
+            "dur": 27,
+            "fare": "46.6",
+            "from": "Central",
+            "time": "19:30:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 192,
+            "dur": 27,
+            "fare": "46.6",
+            "from": "Central",
+            "time": "20:20:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 192,
+            "dur": 27,
+            "fare": "46.6",
+            "from": "Central",
+            "time": "21:15:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 192,
+            "dur": 27,
+            "fare": "46.6",
+            "from": "Central",
+            "time": "22:00:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 192,
+            "dur": 27,
+            "fare": "46.6",
+            "from": "Central",
+            "time": "22:50:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 192,
+            "dur": 27,
+            "fare": "46.6",
+            "from": "Central",
+            "time": "23:40:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 192,
+            "dur": 27,
+            "fare": "46.6",
+            "from": "Central",
+            "nextDay": true,
             "time": "00:30:00.000",
             "to": "PengChau"
         },
         {
             "days": 192,
             "dur": 27,
-            "fare": "54.3",
-            "from": "Central",
-            "time": "03:40:00.000",
-            "to": "PengChau"
-        },
-        {
-            "days": 192,
-            "dur": 27,
-            "fare": "54.3",
+            "fare": "46.6",
             "from": "PengChau",
-            "time": "03:00:00.000",
+            "time": "03:40:00.000",
             "to": "Central"
         },
         {
             "days": 192,
             "dur": 27,
-            "fare": "54.3",
+            "fare": "46.6",
             "from": "PengChau",
             "time": "05:30:00.000",
             "to": "Central"
@@ -483,63 +653,31 @@
         {
             "days": 192,
             "dur": 27,
-            "fare": "54.3",
-            "from": "PengChau",
-            "time": "07:00:00.000",
-            "to": "Central"
-        },
-        {
-            "days": 192,
-            "dur": 27,
-            "fare": "54.3",
+            "fare": "46.6",
             "from": "PengChau",
             "time": "06:30:00.000",
             "to": "Central"
         },
         {
             "days": 192,
-            "dur": 40,
-            "fare": "28.4",
-            "from": "Central",
-            "time": "07:50:00.000",
-            "to": "PengChau"
-        },
-        {
-            "days": 192,
-            "dur": 40,
-            "fare": "28.4",
-            "from": "Central",
+            "dur": 27,
+            "fare": "46.6",
+            "from": "PengChau",
             "time": "07:00:00.000",
-            "to": "PengChau"
+            "to": "Central"
         },
         {
             "days": 192,
             "dur": 27,
-            "fare": "54.3",
-            "from": "Central",
-            "time": "08:40:00.000",
-            "to": "PengChau"
-        },
-        {
-            "days": 192,
-            "dur": 27,
-            "fare": "54.3",
-            "from": "Central",
+            "fare": "46.6",
+            "from": "PengChau",
             "time": "07:50:00.000",
-            "to": "PengChau"
-        },
-        {
-            "days": 192,
-            "dur": 40,
-            "fare": "28.4",
-            "from": "PengChau",
-            "time": "09:30:00.000",
             "to": "Central"
         },
         {
             "days": 192,
-            "dur": 40,
-            "fare": "28.4",
+            "dur": 27,
+            "fare": "46.6",
             "from": "PengChau",
             "time": "08:40:00.000",
             "to": "Central"
@@ -547,55 +685,31 @@
         {
             "days": 192,
             "dur": 27,
-            "fare": "54.3",
-            "from": "PengChau",
-            "time": "10:20:00.000",
-            "to": "Central"
-        },
-        {
-            "days": 192,
-            "dur": 27,
-            "fare": "54.3",
+            "fare": "46.6",
             "from": "PengChau",
             "time": "09:30:00.000",
             "to": "Central"
         },
         {
             "days": 192,
-            "dur": 40,
-            "fare": "28.4",
-            "from": "Central",
-            "time": "11:05:00.000",
-            "to": "PengChau"
-        },
-        {
-            "days": 192,
-            "dur": 40,
-            "fare": "28.4",
-            "from": "Central",
-            "time": "10:20:00.000",
-            "to": "PengChau"
-        },
-        {
-            "days": 192,
             "dur": 27,
-            "fare": "54.3",
-            "from": "Central",
-            "time": "11:10:00.000",
-            "to": "PengChau"
-        },
-        {
-            "days": 192,
-            "dur": 40,
-            "fare": "28.4",
+            "fare": "46.6",
             "from": "PengChau",
-            "time": "12:45:00.000",
+            "time": "10:20:00.000",
             "to": "Central"
         },
         {
             "days": 192,
-            "dur": 40,
-            "fare": "28.4",
+            "dur": 27,
+            "fare": "46.6",
+            "from": "PengChau",
+            "time": "11:10:00.000",
+            "to": "Central"
+        },
+        {
+            "days": 192,
+            "dur": 27,
+            "fare": "46.6",
             "from": "PengChau",
             "time": "11:50:00.000",
             "to": "Central"
@@ -603,63 +717,31 @@
         {
             "days": 192,
             "dur": 27,
-            "fare": "54.3",
-            "from": "PengChau",
-            "time": "13:40:00.000",
-            "to": "Central"
-        },
-        {
-            "days": 192,
-            "dur": 27,
-            "fare": "54.3",
+            "fare": "46.6",
             "from": "PengChau",
             "time": "12:50:00.000",
             "to": "Central"
         },
         {
             "days": 192,
-            "dur": 40,
-            "fare": "28.4",
-            "from": "Central",
-            "time": "14:30:00.000",
-            "to": "PengChau"
-        },
-        {
-            "days": 192,
-            "dur": 40,
-            "fare": "28.4",
-            "from": "Central",
+            "dur": 27,
+            "fare": "46.6",
+            "from": "PengChau",
             "time": "13:30:00.000",
-            "to": "PengChau"
+            "to": "Central"
         },
         {
             "days": 192,
             "dur": 27,
-            "fare": "54.3",
-            "from": "Central",
-            "time": "15:20:00.000",
-            "to": "PengChau"
-        },
-        {
-            "days": 192,
-            "dur": 27,
-            "fare": "54.3",
-            "from": "Central",
+            "fare": "46.6",
+            "from": "PengChau",
             "time": "14:30:00.000",
-            "to": "PengChau"
-        },
-        {
-            "days": 192,
-            "dur": 40,
-            "fare": "28.4",
-            "from": "PengChau",
-            "time": "16:10:00.000",
             "to": "Central"
         },
         {
             "days": 192,
-            "dur": 40,
-            "fare": "28.4",
+            "dur": 27,
+            "fare": "46.6",
             "from": "PengChau",
             "time": "15:20:00.000",
             "to": "Central"
@@ -667,63 +749,31 @@
         {
             "days": 192,
             "dur": 27,
-            "fare": "54.3",
-            "from": "PengChau",
-            "time": "17:00:00.000",
-            "to": "Central"
-        },
-        {
-            "days": 192,
-            "dur": 27,
-            "fare": "54.3",
+            "fare": "46.6",
             "from": "PengChau",
             "time": "16:10:00.000",
             "to": "Central"
         },
         {
             "days": 192,
-            "dur": 40,
-            "fare": "28.4",
-            "from": "Central",
-            "time": "17:50:00.000",
-            "to": "PengChau"
-        },
-        {
-            "days": 192,
-            "dur": 40,
-            "fare": "28.4",
-            "from": "Central",
+            "dur": 27,
+            "fare": "46.6",
+            "from": "PengChau",
             "time": "17:00:00.000",
-            "to": "PengChau"
+            "to": "Central"
         },
         {
             "days": 192,
             "dur": 27,
-            "fare": "54.3",
-            "from": "Central",
-            "time": "18:40:00.000",
-            "to": "PengChau"
-        },
-        {
-            "days": 192,
-            "dur": 27,
-            "fare": "54.3",
-            "from": "Central",
+            "fare": "46.6",
+            "from": "PengChau",
             "time": "17:50:00.000",
-            "to": "PengChau"
-        },
-        {
-            "days": 192,
-            "dur": 40,
-            "fare": "28.4",
-            "from": "PengChau",
-            "time": "19:30:00.000",
             "to": "Central"
         },
         {
             "days": 192,
-            "dur": 40,
-            "fare": "28.4",
+            "dur": 27,
+            "fare": "46.6",
             "from": "PengChau",
             "time": "18:40:00.000",
             "to": "Central"
@@ -731,63 +781,31 @@
         {
             "days": 192,
             "dur": 27,
-            "fare": "54.3",
-            "from": "PengChau",
-            "time": "20:20:00.000",
-            "to": "Central"
-        },
-        {
-            "days": 192,
-            "dur": 27,
-            "fare": "54.3",
+            "fare": "46.6",
             "from": "PengChau",
             "time": "19:30:00.000",
             "to": "Central"
         },
         {
             "days": 192,
-            "dur": 40,
-            "fare": "28.4",
-            "from": "Central",
-            "time": "21:15:00.000",
-            "to": "PengChau"
-        },
-        {
-            "days": 192,
-            "dur": 40,
-            "fare": "28.4",
-            "from": "Central",
+            "dur": 27,
+            "fare": "46.6",
+            "from": "PengChau",
             "time": "20:20:00.000",
-            "to": "PengChau"
+            "to": "Central"
         },
         {
             "days": 192,
             "dur": 27,
-            "fare": "54.3",
-            "from": "Central",
-            "time": "22:00:00.000",
-            "to": "PengChau"
-        },
-        {
-            "days": 192,
-            "dur": 27,
-            "fare": "54.3",
-            "from": "Central",
+            "fare": "46.6",
+            "from": "PengChau",
             "time": "21:15:00.000",
-            "to": "PengChau"
-        },
-        {
-            "days": 192,
-            "dur": 40,
-            "fare": "28.4",
-            "from": "PengChau",
-            "time": "22:50:00.000",
             "to": "Central"
         },
         {
             "days": 192,
-            "dur": 40,
-            "fare": "28.4",
+            "dur": 27,
+            "fare": "46.6",
             "from": "PengChau",
             "time": "22:00:00.000",
             "to": "Central"
@@ -795,193 +813,345 @@
         {
             "days": 192,
             "dur": 27,
-            "fare": "54.3",
-            "from": "PengChau",
-            "time": "23:40:00.000",
-            "to": "Central"
-        },
-        {
-            "days": 192,
-            "dur": 27,
-            "fare": "54.3",
+            "fare": "46.6",
             "from": "PengChau",
             "time": "22:50:00.000",
             "to": "Central"
         },
         {
-            "days": 255,
-            "dur": 20,
-            "fare": "14.5",
-            "from": "MuiWo",
-            "time": "06:30:00.000",
-            "to": "PengChau"
-        },
-        {
-            "days": 255,
-            "dur": 20,
-            "fare": "14.5",
+            "days": 192,
+            "dur": 27,
+            "fare": "46.6",
             "from": "PengChau",
-            "time": "05:40:00.000",
-            "to": "CheungChau",
-            "via": "MuiWo"
+            "time": "23:35:00.000",
+            "to": "Central"
         },
         {
-            "days": 255,
-            "dur": 20,
-            "fare": "14.5",
-            "from": "MuiWo",
-            "time": "07:10:00.000",
-            "to": "PengChau"
-        },
-        {
-            "days": 255,
-            "dur": 20,
-            "fare": "14.5",
-            "from": "PengChau",
-            "time": "07:30:00.000",
-            "to": "CheungChau",
-            "via": "MuiWo"
-        },
-        {
-            "days": 255,
-            "dur": 20,
-            "fare": "14.5",
-            "from": "MuiWo",
-            "time": "09:25:00.000",
-            "to": "PengChau"
-        },
-        {
-            "days": 255,
-            "dur": 20,
-            "fare": "14.5",
+            "days": 63,
+            "dur": 7,
+            "fare": "21.0",
             "from": "PengChau",
             "time": "09:45:00.000",
-            "to": "CheungChau",
-            "via": "MuiWo"
+            "to": "HeiLingChau"
         },
         {
-            "days": 255,
-            "dur": 20,
-            "fare": "14.5",
-            "from": "MuiWo",
-            "time": "11:35:00.000",
+            "days": 63,
+            "dur": 7,
+            "fare": "21.0",
+            "from": "PengChau",
+            "time": "11:15:00.000",
+            "to": "HeiLingChau"
+        },
+        {
+            "days": 63,
+            "dur": 7,
+            "fare": "21.0",
+            "from": "PengChau",
+            "time": "12:45:00.000",
+            "to": "HeiLingChau"
+        },
+        {
+            "days": 63,
+            "dur": 7,
+            "fare": "21.0",
+            "from": "PengChau",
+            "time": "14:15:00.000",
+            "to": "HeiLingChau"
+        },
+        {
+            "days": 63,
+            "dur": 7,
+            "fare": "21.0",
+            "from": "PengChau",
+            "time": "15:45:00.000",
+            "to": "HeiLingChau"
+        },
+        {
+            "days": 63,
+            "dur": 7,
+            "fare": "21.0",
+            "from": "PengChau",
+            "time": "18:30:00.000",
+            "to": "HeiLingChau"
+        },
+        {
+            "days": 63,
+            "dur": 7,
+            "fare": "21.0",
+            "from": "PengChau",
+            "time": "20:00:00.000",
+            "to": "HeiLingChau"
+        },
+        {
+            "days": 63,
+            "dur": 7,
+            "fare": "21.0",
+            "from": "PengChau",
+            "time": "21:45:00.000",
+            "to": "HeiLingChau"
+        },
+        {
+            "days": 63,
+            "dur": 7,
+            "fare": "21.0",
+            "from": "PengChau",
+            "nextDay": true,
+            "time": "01:00:00.000",
+            "to": "HeiLingChau"
+        },
+        {
+            "days": 63,
+            "dur": 7,
+            "fare": "21.0",
+            "from": "HeiLingChau",
+            "time": "07:05:00.000",
             "to": "PengChau"
         },
         {
-            "days": 255,
-            "dur": 20,
-            "fare": "14.5",
-            "from": "PengChau",
-            "time": "11:55:00.000",
-            "to": "CheungChau",
-            "via": "MuiWo"
-        },
-        {
-            "days": 255,
-            "dur": 20,
-            "fare": "14.5",
-            "from": "MuiWo",
-            "time": "13:15:00.000",
+            "days": 63,
+            "dur": 7,
+            "fare": "21.0",
+            "from": "HeiLingChau",
+            "time": "09:45:00.000",
             "to": "PengChau"
         },
         {
-            "days": 255,
-            "dur": 20,
-            "fare": "14.5",
-            "from": "PengChau",
-            "time": "13:35:00.000",
-            "to": "CheungChau",
-            "via": "MuiWo"
-        },
-        {
-            "days": 255,
-            "dur": 20,
-            "fare": "14.5",
-            "from": "MuiWo",
-            "time": "15:20:00.000",
+            "days": 63,
+            "dur": 7,
+            "fare": "21.0",
+            "from": "HeiLingChau",
+            "time": "11:15:00.000",
             "to": "PengChau"
         },
         {
-            "days": 255,
-            "dur": 20,
-            "fare": "14.5",
-            "from": "PengChau",
-            "time": "15:40:00.000",
-            "to": "CheungChau",
-            "via": "MuiWo"
+            "days": 63,
+            "dur": 7,
+            "fare": "21.0",
+            "from": "HeiLingChau",
+            "time": "12:45:00.000",
+            "to": "PengChau"
         },
         {
-            "days": 255,
-            "dur": 20,
-            "fare": "14.5",
-            "from": "MuiWo",
+            "days": 63,
+            "dur": 7,
+            "fare": "21.0",
+            "from": "HeiLingChau",
+            "time": "14:15:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 63,
+            "dur": 7,
+            "fare": "21.0",
+            "from": "HeiLingChau",
+            "time": "15:45:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 63,
+            "dur": 7,
+            "fare": "21.0",
+            "from": "HeiLingChau",
+            "time": "18:40:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 63,
+            "dur": 7,
+            "fare": "21.0",
+            "from": "HeiLingChau",
+            "time": "20:10:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 63,
+            "dur": 7,
+            "fare": "21.0",
+            "from": "HeiLingChau",
+            "time": "21:55:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 192,
+            "dur": 7,
+            "fare": "21.0",
+            "from": "PengChau",
+            "time": "07:30:00.000",
+            "to": "HeiLingChau"
+        },
+        {
+            "days": 192,
+            "dur": 7,
+            "fare": "21.0",
+            "from": "PengChau",
+            "time": "09:10:00.000",
+            "to": "HeiLingChau"
+        },
+        {
+            "days": 192,
+            "dur": 7,
+            "fare": "21.0",
+            "from": "PengChau",
+            "time": "10:50:00.000",
+            "to": "HeiLingChau"
+        },
+        {
+            "days": 192,
+            "dur": 7,
+            "fare": "21.0",
+            "from": "PengChau",
+            "time": "12:30:00.000",
+            "to": "HeiLingChau"
+        },
+        {
+            "days": 192,
+            "dur": 7,
+            "fare": "21.0",
+            "from": "PengChau",
+            "time": "14:10:00.000",
+            "to": "HeiLingChau"
+        },
+        {
+            "days": 192,
+            "dur": 7,
+            "fare": "21.0",
+            "from": "PengChau",
+            "time": "15:50:00.000",
+            "to": "HeiLingChau"
+        },
+        {
+            "days": 192,
+            "dur": 7,
+            "fare": "21.0",
+            "from": "PengChau",
             "time": "17:30:00.000",
+            "to": "HeiLingChau"
+        },
+        {
+            "days": 192,
+            "dur": 7,
+            "fare": "21.0",
+            "from": "PengChau",
+            "time": "19:10:00.000",
+            "to": "HeiLingChau"
+        },
+        {
+            "days": 192,
+            "dur": 7,
+            "fare": "21.0",
+            "from": "PengChau",
+            "time": "20:50:00.000",
+            "to": "HeiLingChau"
+        },
+        {
+            "days": 192,
+            "dur": 7,
+            "fare": "21.0",
+            "from": "PengChau",
+            "time": "22:30:00.000",
+            "to": "HeiLingChau"
+        },
+        {
+            "days": 192,
+            "dur": 7,
+            "fare": "21.0",
+            "from": "PengChau",
+            "nextDay": true,
+            "time": "00:10:00.000",
+            "to": "HeiLingChau"
+        },
+        {
+            "days": 192,
+            "dur": 7,
+            "fare": "21.0",
+            "from": "HeiLingChau",
+            "time": "06:10:00.000",
             "to": "PengChau"
         },
         {
-            "days": 255,
-            "dur": 20,
-            "fare": "14.5",
-            "from": "PengChau",
-            "time": "17:55:00.000",
-            "to": "CheungChau",
-            "via": "MuiWo"
-        },
-        {
-            "days": 255,
-            "dur": 20,
-            "fare": "14.5",
-            "from": "MuiWo",
-            "time": "19:30:00.000",
+            "days": 192,
+            "dur": 7,
+            "fare": "21.0",
+            "from": "HeiLingChau",
+            "time": "07:40:00.000",
             "to": "PengChau"
         },
         {
-            "days": 255,
-            "dur": 20,
-            "fare": "14.5",
-            "from": "PengChau",
-            "time": "19:50:00.000",
-            "to": "CheungChau",
-            "via": "MuiWo"
-        },
-        {
-            "days": 255,
-            "dur": 20,
-            "fare": "14.5",
-            "from": "MuiWo",
-            "time": "21:30:00.000",
+            "days": 192,
+            "dur": 7,
+            "fare": "21.0",
+            "from": "HeiLingChau",
+            "time": "09:20:00.000",
             "to": "PengChau"
         },
         {
-            "days": 255,
-            "dur": 20,
-            "fare": "14.5",
-            "from": "PengChau",
-            "time": "21:50:00.000",
-            "to": "CheungChau",
-            "via": "MuiWo"
-        },
-        {
-            "days": 255,
-            "dur": 20,
-            "fare": "14.5",
-            "from": "MuiWo",
-            "time": "23:25:00.000",
+            "days": 192,
+            "dur": 7,
+            "fare": "21.0",
+            "from": "HeiLingChau",
+            "time": "11:00:00.000",
             "to": "PengChau"
         },
         {
-            "days": 255,
-            "dur": 20,
-            "fare": "14.5",
-            "from": "PengChau",
-            "time": "23:45:00.000",
-            "to": "CheungChau",
-            "via": "MuiWo"
+            "days": 192,
+            "dur": 7,
+            "fare": "21.0",
+            "from": "HeiLingChau",
+            "time": "12:40:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 192,
+            "dur": 7,
+            "fare": "21.0",
+            "from": "HeiLingChau",
+            "time": "14:20:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 192,
+            "dur": 7,
+            "fare": "21.0",
+            "from": "HeiLingChau",
+            "time": "16:00:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 192,
+            "dur": 7,
+            "fare": "21.0",
+            "from": "HeiLingChau",
+            "time": "17:40:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 192,
+            "dur": 7,
+            "fare": "21.0",
+            "from": "HeiLingChau",
+            "time": "19:20:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 192,
+            "dur": 7,
+            "fare": "21.0",
+            "from": "HeiLingChau",
+            "time": "21:00:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 192,
+            "dur": 7,
+            "fare": "21.0",
+            "from": "HeiLingChau",
+            "time": "22:40:00.000",
+            "to": "PengChau"
         },
         {
             "days": 63,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
             "from": "PengChau",
             "time": "06:30:00.000",
             "to": "DiscoveryBay"
@@ -989,7 +1159,7 @@
         {
             "days": 63,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
             "from": "PengChau",
             "time": "07:00:00.000",
             "to": "DiscoveryBay"
@@ -997,7 +1167,7 @@
         {
             "days": 63,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
             "from": "PengChau",
             "time": "07:20:00.000",
             "to": "DiscoveryBay"
@@ -1005,7 +1175,7 @@
         {
             "days": 63,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
             "from": "PengChau",
             "time": "07:45:00.000",
             "to": "DiscoveryBay"
@@ -1013,7 +1183,7 @@
         {
             "days": 63,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
             "from": "PengChau",
             "time": "08:30:00.000",
             "to": "DiscoveryBay"
@@ -1021,7 +1191,7 @@
         {
             "days": 63,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
             "from": "PengChau",
             "time": "09:10:00.000",
             "to": "DiscoveryBay"
@@ -1029,15 +1199,15 @@
         {
             "days": 63,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
             "from": "PengChau",
             "time": "10:15:00.000",
             "to": "DiscoveryBay"
         },
         {
             "days": 63,
-            "dur": 20,
-            "fare": "7.5",
+            "dur": 15,
+            "fare": "9.0",
             "from": "PengChau",
             "time": "11:20:00.000",
             "to": "DiscoveryBay",
@@ -1045,8 +1215,8 @@
         },
         {
             "days": 63,
-            "dur": 20,
-            "fare": "7.5",
+            "dur": 15,
+            "fare": "9.0",
             "from": "PengChau",
             "time": "12:20:00.000",
             "to": "DiscoveryBay",
@@ -1055,7 +1225,7 @@
         {
             "days": 63,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
             "from": "PengChau",
             "time": "13:00:00.000",
             "to": "DiscoveryBay"
@@ -1063,7 +1233,7 @@
         {
             "days": 63,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
             "from": "PengChau",
             "time": "14:20:00.000",
             "to": "DiscoveryBay"
@@ -1071,33 +1241,41 @@
         {
             "days": 32,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
             "from": "PengChau",
-            "time": "15:40:00.000",
+            "time": "15:30:00.000",
             "to": "DiscoveryBay"
         },
         {
             "days": 63,
-            "dur": 20,
-            "fare": "7.5",
+            "dur": 15,
+            "fare": "9.0",
             "from": "PengChau",
-            "time": "16:15:00.000",
-            "to": "DiscoveryBay",
-            "via": "TrappistMonastery"
-        },
-        {
-            "days": 63,
-            "dur": 20,
-            "fare": "7.5",
-            "from": "PengChau",
-            "time": "17:00:00.000",
+            "time": "16:05:00.000",
             "to": "DiscoveryBay",
             "via": "TrappistMonastery"
         },
         {
             "days": 63,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
+            "from": "PengChau",
+            "time": "16:45:00.000",
+            "to": "DiscoveryBay"
+        },
+        {
+            "days": 63,
+            "dur": 15,
+            "fare": "9.0",
+            "from": "PengChau",
+            "time": "17:10:00.000",
+            "to": "DiscoveryBay",
+            "via": "TrappistMonastery"
+        },
+        {
+            "days": 63,
+            "dur": 10,
+            "fare": "9.0",
             "from": "PengChau",
             "time": "17:45:00.000",
             "to": "DiscoveryBay"
@@ -1105,7 +1283,7 @@
         {
             "days": 63,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
             "from": "PengChau",
             "time": "18:15:00.000",
             "to": "DiscoveryBay"
@@ -1113,7 +1291,7 @@
         {
             "days": 63,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
             "from": "PengChau",
             "time": "18:45:00.000",
             "to": "DiscoveryBay"
@@ -1121,7 +1299,7 @@
         {
             "days": 63,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
             "from": "PengChau",
             "time": "19:45:00.000",
             "to": "DiscoveryBay"
@@ -1129,7 +1307,7 @@
         {
             "days": 63,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
             "from": "PengChau",
             "time": "20:45:00.000",
             "to": "DiscoveryBay"
@@ -1137,7 +1315,7 @@
         {
             "days": 63,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
             "from": "PengChau",
             "time": "22:00:00.000",
             "to": "DiscoveryBay"
@@ -1145,7 +1323,15 @@
         {
             "days": 63,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "45.0",
+            "from": "PengChau",
+            "time": "23:10:00.000",
+            "to": "DiscoveryBay"
+        },
+        {
+            "days": 63,
+            "dur": 10,
+            "fare": "9.0",
             "from": "DiscoveryBay",
             "time": "06:45:00.000",
             "to": "PengChau"
@@ -1153,7 +1339,7 @@
         {
             "days": 63,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
             "from": "DiscoveryBay",
             "time": "07:10:00.000",
             "to": "PengChau"
@@ -1161,15 +1347,15 @@
         {
             "days": 63,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
             "from": "DiscoveryBay",
             "time": "07:30:00.000",
             "to": "PengChau"
         },
         {
             "days": 63,
-            "dur": 20,
-            "fare": "7.5",
+            "dur": 15,
+            "fare": "9.0",
             "from": "DiscoveryBay",
             "time": "08:00:00.000",
             "to": "PengChau",
@@ -1178,15 +1364,15 @@
         {
             "days": 63,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
             "from": "DiscoveryBay",
             "time": "08:45:00.000",
             "to": "PengChau"
         },
         {
             "days": 63,
-            "dur": 20,
-            "fare": "7.5",
+            "dur": 15,
+            "fare": "9.0",
             "from": "DiscoveryBay",
             "time": "09:20:00.000",
             "to": "PengChau",
@@ -1194,8 +1380,8 @@
         },
         {
             "days": 63,
-            "dur": 20,
-            "fare": "7.5",
+            "dur": 15,
+            "fare": "9.0",
             "from": "DiscoveryBay",
             "time": "10:30:00.000",
             "to": "PengChau",
@@ -1204,7 +1390,7 @@
         {
             "days": 63,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
             "from": "DiscoveryBay",
             "time": "11:40:00.000",
             "to": "PengChau"
@@ -1212,7 +1398,7 @@
         {
             "days": 63,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
             "from": "DiscoveryBay",
             "time": "12:40:00.000",
             "to": "PengChau"
@@ -1220,15 +1406,15 @@
         {
             "days": 63,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
             "from": "DiscoveryBay",
             "time": "13:20:00.000",
             "to": "PengChau"
         },
         {
             "days": 63,
-            "dur": 20,
-            "fare": "7.5",
+            "dur": 15,
+            "fare": "9.0",
             "from": "DiscoveryBay",
             "time": "14:35:00.000",
             "to": "PengChau",
@@ -1236,25 +1422,25 @@
         },
         {
             "days": 32,
-            "dur": 20,
-            "fare": "7.5",
+            "dur": 15,
+            "fare": "9.0",
             "from": "DiscoveryBay",
-            "time": "15:50:00.000",
+            "time": "15:40:00.000",
             "to": "PengChau",
             "via": "TrappistMonastery"
         },
         {
             "days": 63,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
             "from": "DiscoveryBay",
-            "time": "16:40:00.000",
+            "time": "16:30:00.000",
             "to": "PengChau"
         },
         {
             "days": 63,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
             "from": "DiscoveryBay",
             "time": "17:00:00.000",
             "to": "PengChau"
@@ -1262,7 +1448,7 @@
         {
             "days": 63,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
             "from": "DiscoveryBay",
             "time": "17:30:00.000",
             "to": "PengChau"
@@ -1270,7 +1456,7 @@
         {
             "days": 63,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
             "from": "DiscoveryBay",
             "time": "18:00:00.000",
             "to": "PengChau"
@@ -1278,7 +1464,7 @@
         {
             "days": 63,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
             "from": "DiscoveryBay",
             "time": "18:30:00.000",
             "to": "PengChau"
@@ -1286,7 +1472,7 @@
         {
             "days": 63,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
             "from": "DiscoveryBay",
             "time": "19:00:00.000",
             "to": "PengChau"
@@ -1294,7 +1480,7 @@
         {
             "days": 63,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
             "from": "DiscoveryBay",
             "time": "20:00:00.000",
             "to": "PengChau"
@@ -1302,7 +1488,7 @@
         {
             "days": 63,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
             "from": "DiscoveryBay",
             "time": "21:00:00.000",
             "to": "PengChau"
@@ -1310,7 +1496,7 @@
         {
             "days": 63,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
             "from": "DiscoveryBay",
             "time": "22:15:00.000",
             "to": "PengChau"
@@ -1318,15 +1504,87 @@
         {
             "days": 63,
             "dur": 10,
-            "fare": "38.0",
+            "fare": "45.0",
             "from": "DiscoveryBay",
             "time": "23:20:00.000",
             "to": "PengChau"
         },
         {
+            "days": 63,
+            "dur": 10,
+            "fare": "9.0",
+            "from": "TrappistMonastery",
+            "time": "08:10:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 63,
+            "dur": 10,
+            "fare": "9.0",
+            "from": "TrappistMonastery",
+            "time": "09:30:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 63,
+            "dur": 10,
+            "fare": "9.0",
+            "from": "TrappistMonastery",
+            "time": "10:45:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 63,
+            "dur": 10,
+            "fare": "9.0",
+            "from": "TrappistMonastery",
+            "time": "11:30:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 63,
+            "dur": 10,
+            "fare": "9.0",
+            "from": "TrappistMonastery",
+            "time": "12:30:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 63,
+            "dur": 10,
+            "fare": "9.0",
+            "from": "TrappistMonastery",
+            "time": "14:45:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 32,
+            "dur": 10,
+            "fare": "9.0",
+            "from": "TrappistMonastery",
+            "time": "15:50:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 63,
+            "dur": 10,
+            "fare": "9.0",
+            "from": "TrappistMonastery",
+            "time": "16:15:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 63,
+            "dur": 10,
+            "fare": "9.0",
+            "from": "TrappistMonastery",
+            "time": "17:20:00.000",
+            "to": "PengChau"
+        },
+        {
             "days": 192,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
             "from": "PengChau",
             "time": "06:30:00.000",
             "to": "DiscoveryBay"
@@ -1334,7 +1592,7 @@
         {
             "days": 192,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
             "from": "PengChau",
             "time": "07:00:00.000",
             "to": "DiscoveryBay"
@@ -1342,7 +1600,7 @@
         {
             "days": 192,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
             "from": "PengChau",
             "time": "07:45:00.000",
             "to": "DiscoveryBay"
@@ -1350,7 +1608,7 @@
         {
             "days": 192,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
             "from": "PengChau",
             "time": "08:45:00.000",
             "to": "DiscoveryBay"
@@ -1358,15 +1616,15 @@
         {
             "days": 192,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
             "from": "PengChau",
             "time": "09:30:00.000",
             "to": "DiscoveryBay"
         },
         {
             "days": 192,
-            "dur": 20,
-            "fare": "7.5",
+            "dur": 15,
+            "fare": "9.0",
             "from": "PengChau",
             "time": "10:15:00.000",
             "to": "DiscoveryBay",
@@ -1375,15 +1633,15 @@
         {
             "days": 192,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
             "from": "PengChau",
             "time": "11:00:00.000",
             "to": "DiscoveryBay"
         },
         {
             "days": 192,
-            "dur": 20,
-            "fare": "7.5",
+            "dur": 15,
+            "fare": "9.0",
             "from": "PengChau",
             "time": "12:10:00.000",
             "to": "DiscoveryBay",
@@ -1392,7 +1650,7 @@
         {
             "days": 192,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
             "from": "PengChau",
             "time": "13:00:00.000",
             "to": "DiscoveryBay"
@@ -1400,7 +1658,7 @@
         {
             "days": 192,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
             "from": "PengChau",
             "time": "13:35:00.000",
             "to": "DiscoveryBay"
@@ -1408,7 +1666,7 @@
         {
             "days": 192,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
             "from": "PengChau",
             "time": "14:30:00.000",
             "to": "DiscoveryBay"
@@ -1416,15 +1674,15 @@
         {
             "days": 192,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
             "from": "PengChau",
             "time": "15:40:00.000",
             "to": "DiscoveryBay"
         },
         {
             "days": 192,
-            "dur": 20,
-            "fare": "7.5",
+            "dur": 15,
+            "fare": "9.0",
             "from": "PengChau",
             "time": "16:15:00.000",
             "to": "DiscoveryBay",
@@ -1432,8 +1690,8 @@
         },
         {
             "days": 192,
-            "dur": 20,
-            "fare": "7.5",
+            "dur": 15,
+            "fare": "9.0",
             "from": "PengChau",
             "time": "17:00:00.000",
             "to": "DiscoveryBay",
@@ -1442,7 +1700,7 @@
         {
             "days": 192,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
             "from": "PengChau",
             "time": "17:45:00.000",
             "to": "DiscoveryBay"
@@ -1450,7 +1708,7 @@
         {
             "days": 192,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
             "from": "PengChau",
             "time": "18:15:00.000",
             "to": "DiscoveryBay"
@@ -1458,7 +1716,7 @@
         {
             "days": 192,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
             "from": "PengChau",
             "time": "18:45:00.000",
             "to": "DiscoveryBay"
@@ -1466,7 +1724,7 @@
         {
             "days": 192,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
             "from": "PengChau",
             "time": "19:45:00.000",
             "to": "DiscoveryBay"
@@ -1474,7 +1732,7 @@
         {
             "days": 192,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
             "from": "PengChau",
             "time": "20:45:00.000",
             "to": "DiscoveryBay"
@@ -1482,7 +1740,7 @@
         {
             "days": 192,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
             "from": "PengChau",
             "time": "22:00:00.000",
             "to": "DiscoveryBay"
@@ -1490,7 +1748,15 @@
         {
             "days": 192,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "45.0",
+            "from": "PengChau",
+            "time": "23:10:00.000",
+            "to": "DiscoveryBay"
+        },
+        {
+            "days": 192,
+            "dur": 10,
+            "fare": "9.0",
             "from": "DiscoveryBay",
             "time": "06:45:00.000",
             "to": "PengChau"
@@ -1498,15 +1764,15 @@
         {
             "days": 192,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
             "from": "DiscoveryBay",
             "time": "07:10:00.000",
             "to": "PengChau"
         },
         {
             "days": 192,
-            "dur": 20,
-            "fare": "7.5",
+            "dur": 15,
+            "fare": "9.0",
             "from": "DiscoveryBay",
             "time": "08:00:00.000",
             "to": "PengChau",
@@ -1515,15 +1781,15 @@
         {
             "days": 192,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
             "from": "DiscoveryBay",
             "time": "09:00:00.000",
             "to": "PengChau"
         },
         {
             "days": 192,
-            "dur": 20,
-            "fare": "7.5",
+            "dur": 15,
+            "fare": "9.0",
             "from": "DiscoveryBay",
             "time": "09:40:00.000",
             "to": "PengChau",
@@ -1532,15 +1798,15 @@
         {
             "days": 192,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
             "from": "DiscoveryBay",
             "time": "10:40:00.000",
             "to": "PengChau"
         },
         {
             "days": 192,
-            "dur": 20,
-            "fare": "7.5",
+            "dur": 15,
+            "fare": "9.0",
             "from": "DiscoveryBay",
             "time": "11:15:00.000",
             "to": "PengChau",
@@ -1549,7 +1815,7 @@
         {
             "days": 192,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
             "from": "DiscoveryBay",
             "time": "12:30:00.000",
             "to": "PengChau"
@@ -1557,7 +1823,7 @@
         {
             "days": 192,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
             "from": "DiscoveryBay",
             "time": "13:20:00.000",
             "to": "PengChau"
@@ -1565,15 +1831,15 @@
         {
             "days": 192,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
             "from": "DiscoveryBay",
             "time": "13:50:00.000",
             "to": "PengChau"
         },
         {
             "days": 192,
-            "dur": 20,
-            "fare": "7.5",
+            "dur": 15,
+            "fare": "9.0",
             "from": "DiscoveryBay",
             "time": "14:45:00.000",
             "to": "PengChau",
@@ -1581,8 +1847,8 @@
         },
         {
             "days": 192,
-            "dur": 20,
-            "fare": "7.5",
+            "dur": 15,
+            "fare": "9.0",
             "from": "DiscoveryBay",
             "time": "15:50:00.000",
             "to": "PengChau",
@@ -1591,7 +1857,7 @@
         {
             "days": 192,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
             "from": "DiscoveryBay",
             "time": "16:40:00.000",
             "to": "PengChau"
@@ -1599,7 +1865,7 @@
         {
             "days": 192,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
             "from": "DiscoveryBay",
             "time": "17:30:00.000",
             "to": "PengChau"
@@ -1607,7 +1873,7 @@
         {
             "days": 192,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
             "from": "DiscoveryBay",
             "time": "18:00:00.000",
             "to": "PengChau"
@@ -1615,7 +1881,7 @@
         {
             "days": 192,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
             "from": "DiscoveryBay",
             "time": "18:30:00.000",
             "to": "PengChau"
@@ -1623,7 +1889,7 @@
         {
             "days": 192,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
             "from": "DiscoveryBay",
             "time": "19:00:00.000",
             "to": "PengChau"
@@ -1631,7 +1897,7 @@
         {
             "days": 192,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
             "from": "DiscoveryBay",
             "time": "20:00:00.000",
             "to": "PengChau"
@@ -1639,7 +1905,7 @@
         {
             "days": 192,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
             "from": "DiscoveryBay",
             "time": "21:00:00.000",
             "to": "PengChau"
@@ -1647,7 +1913,7 @@
         {
             "days": 192,
             "dur": 10,
-            "fare": "7.5",
+            "fare": "9.0",
             "from": "DiscoveryBay",
             "time": "22:15:00.000",
             "to": "PengChau"
@@ -1655,22 +1921,198 @@
         {
             "days": 192,
             "dur": 10,
-            "fare": "38.0",
+            "fare": "45.0",
             "from": "DiscoveryBay",
             "time": "23:20:00.000",
             "to": "PengChau"
         },
         {
+            "days": 192,
+            "dur": 10,
+            "fare": "9.0",
+            "from": "TrappistMonastery",
+            "time": "08:10:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 192,
+            "dur": 10,
+            "fare": "9.0",
+            "from": "TrappistMonastery",
+            "time": "09:50:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 192,
+            "dur": 10,
+            "fare": "9.0",
+            "from": "TrappistMonastery",
+            "time": "10:25:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 192,
+            "dur": 10,
+            "fare": "9.0",
+            "from": "TrappistMonastery",
+            "time": "11:30:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 192,
+            "dur": 10,
+            "fare": "9.0",
+            "from": "TrappistMonastery",
+            "time": "12:20:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 192,
+            "dur": 10,
+            "fare": "9.0",
+            "from": "TrappistMonastery",
+            "time": "15:00:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 192,
+            "dur": 10,
+            "fare": "9.0",
+            "from": "TrappistMonastery",
+            "time": "16:00:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 192,
+            "dur": 10,
+            "fare": "9.0",
+            "from": "TrappistMonastery",
+            "time": "16:25:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 192,
+            "dur": 10,
+            "fare": "9.0",
+            "from": "TrappistMonastery",
+            "time": "17:10:00.000",
+            "to": "PengChau"
+        },
+        {
             "days": 32,
-            "dur": 20,
+            "dur": 25,
             "fare": "12.0",
             "from": "DiscoveryBay",
             "time": "07:15:00.000",
             "to": "MuiWo"
         },
         {
+            "days": 192,
+            "dur": 25,
+            "fare": "15.0",
+            "from": "DiscoveryBay",
+            "time": "08:45:00.000",
+            "to": "MuiWo"
+        },
+        {
             "days": 32,
-            "dur": 20,
+            "dur": 25,
+            "fare": "12.0",
+            "from": "DiscoveryBay",
+            "time": "10:45:00.000",
+            "to": "MuiWo"
+        },
+        {
+            "days": 192,
+            "dur": 25,
+            "fare": "15.0",
+            "from": "DiscoveryBay",
+            "time": "10:45:00.000",
+            "to": "MuiWo"
+        },
+        {
+            "days": 192,
+            "dur": 25,
+            "fare": "15.0",
+            "from": "DiscoveryBay",
+            "time": "11:45:00.000",
+            "to": "MuiWo"
+        },
+        {
+            "days": 32,
+            "dur": 25,
+            "fare": "12.0",
+            "from": "DiscoveryBay",
+            "time": "13:15:00.000",
+            "to": "MuiWo"
+        },
+        {
+            "days": 192,
+            "dur": 25,
+            "fare": "15.0",
+            "from": "DiscoveryBay",
+            "time": "13:15:00.000",
+            "to": "MuiWo"
+        },
+        {
+            "days": 192,
+            "dur": 25,
+            "fare": "15.0",
+            "from": "DiscoveryBay",
+            "time": "15:05:00.000",
+            "to": "MuiWo"
+        },
+        {
+            "days": 32,
+            "dur": 25,
+            "fare": "12.0",
+            "from": "DiscoveryBay",
+            "time": "16:15:00.000",
+            "to": "MuiWo"
+        },
+        {
+            "days": 192,
+            "dur": 25,
+            "fare": "15.0",
+            "from": "DiscoveryBay",
+            "time": "16:15:00.000",
+            "to": "MuiWo"
+        },
+        {
+            "days": 32,
+            "dur": 25,
+            "fare": "12.0",
+            "from": "DiscoveryBay",
+            "time": "18:15:00.000",
+            "to": "MuiWo"
+        },
+        {
+            "days": 192,
+            "dur": 25,
+            "fare": "15.0",
+            "from": "DiscoveryBay",
+            "time": "18:15:00.000",
+            "to": "MuiWo"
+        },
+        {
+            "days": 32,
+            "dur": 25,
+            "fare": "12.0",
+            "from": "DiscoveryBay",
+            "time": "20:05:00.000",
+            "to": "MuiWo"
+        },
+        {
+            "days": 192,
+            "dur": 25,
+            "fare": "15.0",
+            "from": "DiscoveryBay",
+            "time": "20:05:00.000",
+            "to": "MuiWo"
+        },
+        {
+            "days": 32,
+            "dur": 25,
             "fare": "12.0",
             "from": "MuiWo",
             "time": "07:45:00.000",
@@ -1678,31 +2120,15 @@
         },
         {
             "days": 192,
-            "dur": 20,
-            "fare": "12.0",
-            "from": "DiscoveryBay",
-            "time": "08:45:00.000",
-            "to": "MuiWo"
-        },
-        {
-            "days": 192,
-            "dur": 20,
-            "fare": "12.0",
+            "dur": 25,
+            "fare": "15.0",
             "from": "MuiWo",
             "time": "09:15:00.000",
             "to": "DiscoveryBay"
         },
         {
-            "days": 224,
-            "dur": 20,
-            "fare": "12.0",
-            "from": "DiscoveryBay",
-            "time": "10:45:00.000",
-            "to": "MuiWo"
-        },
-        {
-            "days": 224,
-            "dur": 20,
+            "days": 32,
+            "dur": 25,
             "fare": "12.0",
             "from": "MuiWo",
             "time": "11:15:00.000",
@@ -1710,31 +2136,23 @@
         },
         {
             "days": 192,
-            "dur": 20,
-            "fare": "12.0",
-            "from": "DiscoveryBay",
-            "time": "11:45:00.000",
-            "to": "MuiWo"
+            "dur": 25,
+            "fare": "15.0",
+            "from": "MuiWo",
+            "time": "11:15:00.000",
+            "to": "DiscoveryBay"
         },
         {
             "days": 192,
-            "dur": 20,
-            "fare": "12.0",
+            "dur": 25,
+            "fare": "15.0",
             "from": "MuiWo",
             "time": "12:15:00.000",
             "to": "DiscoveryBay"
         },
         {
-            "days": 224,
-            "dur": 20,
-            "fare": "12.0",
-            "from": "DiscoveryBay",
-            "time": "13:15:00.000",
-            "to": "MuiWo"
-        },
-        {
-            "days": 224,
-            "dur": 20,
+            "days": 32,
+            "dur": 25,
             "fare": "12.0",
             "from": "MuiWo",
             "time": "13:45:00.000",
@@ -1742,86 +2160,528 @@
         },
         {
             "days": 192,
-            "dur": 20,
-            "fare": "12.0",
-            "from": "DiscoveryBay",
-            "time": "15:05:00.000",
-            "to": "MuiWo"
+            "dur": 25,
+            "fare": "15.0",
+            "from": "MuiWo",
+            "time": "13:45:00.000",
+            "to": "DiscoveryBay"
         },
         {
             "days": 192,
-            "dur": 20,
-            "fare": "12.0",
+            "dur": 25,
+            "fare": "15.0",
             "from": "MuiWo",
             "time": "15:35:00.000",
             "to": "DiscoveryBay"
         },
         {
-            "days": 224,
-            "dur": 20,
-            "fare": "12.0",
-            "from": "DiscoveryBay",
-            "time": "16:15:00.000",
-            "to": "MuiWo"
-        },
-        {
-            "days": 224,
-            "dur": 20,
+            "days": 32,
+            "dur": 25,
             "fare": "12.0",
             "from": "MuiWo",
             "time": "16:45:00.000",
             "to": "DiscoveryBay"
         },
         {
-            "days": 224,
-            "dur": 20,
-            "fare": "12.0",
-            "from": "DiscoveryBay",
-            "time": "18:15:00.000",
-            "to": "MuiWo"
+            "days": 192,
+            "dur": 25,
+            "fare": "15.0",
+            "from": "MuiWo",
+            "time": "16:45:00.000",
+            "to": "DiscoveryBay"
         },
         {
-            "days": 224,
-            "dur": 20,
+            "days": 32,
+            "dur": 25,
             "fare": "12.0",
             "from": "MuiWo",
             "time": "18:45:00.000",
             "to": "DiscoveryBay"
         },
         {
-            "days": 224,
-            "dur": 20,
-            "fare": "12.0",
-            "from": "DiscoveryBay",
-            "time": "20:05:00.000",
-            "to": "MuiWo"
+            "days": 192,
+            "dur": 25,
+            "fare": "15.0",
+            "from": "MuiWo",
+            "time": "18:45:00.000",
+            "to": "DiscoveryBay"
         },
         {
-            "days": 224,
-            "dur": 20,
+            "days": 32,
+            "dur": 25,
             "fare": "12.0",
             "from": "MuiWo",
             "time": "20:30:00.000",
             "to": "DiscoveryBay"
+        },
+        {
+            "days": 192,
+            "dur": 25,
+            "fare": "15.0",
+            "from": "MuiWo",
+            "time": "20:30:00.000",
+            "to": "DiscoveryBay"
+        },
+        {
+            "days": 255,
+            "dur": 35,
+            "fare": "16.3",
+            "from": "CheungChau",
+            "time": "06:00:00.000",
+            "to": "MuiWo"
+        },
+        {
+            "days": 255,
+            "dur": 20,
+            "fare": "16.3",
+            "from": "MuiWo",
+            "time": "06:30:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 255,
+            "dur": 20,
+            "fare": "16.3",
+            "from": "PengChau",
+            "time": "05:40:00.000",
+            "to": "MuiWo"
+        },
+        {
+            "days": 255,
+            "dur": 35,
+            "fare": "16.3",
+            "from": "MuiWo",
+            "time": "06:00:00.000",
+            "to": "CheungChau"
+        },
+        {
+            "days": 255,
+            "dur": 20,
+            "fare": "16.3",
+            "from": "CheungChau",
+            "time": "06:35:00.000",
+            "to": "ChiMaWan"
+        },
+        {
+            "days": 255,
+            "dur": 15,
+            "fare": "16.3",
+            "from": "ChiMaWan",
+            "time": "06:52:00.000",
+            "to": "MuiWo"
+        },
+        {
+            "days": 255,
+            "dur": 20,
+            "fare": "16.3",
+            "from": "MuiWo",
+            "time": "07:10:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 255,
+            "dur": 20,
+            "fare": "16.3",
+            "from": "PengChau",
+            "time": "07:30:00.000",
+            "to": "MuiWo"
+        },
+        {
+            "days": 255,
+            "dur": 15,
+            "fare": "16.3",
+            "from": "MuiWo",
+            "time": "08:00:00.000",
+            "to": "ChiMaWan"
+        },
+        {
+            "days": 255,
+            "dur": 20,
+            "fare": "16.3",
+            "from": "ChiMaWan",
+            "time": "08:20:00.000",
+            "to": "CheungChau"
+        },
+        {
+            "days": 255,
+            "dur": 20,
+            "fare": "16.3",
+            "from": "CheungChau",
+            "time": "08:45:00.000",
+            "to": "ChiMaWan"
+        },
+        {
+            "days": 255,
+            "dur": 15,
+            "fare": "16.3",
+            "from": "ChiMaWan",
+            "time": "09:05:00.000",
+            "to": "MuiWo"
+        },
+        {
+            "days": 255,
+            "dur": 20,
+            "fare": "16.3",
+            "from": "MuiWo",
+            "time": "09:25:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 255,
+            "dur": 20,
+            "fare": "16.3",
+            "from": "PengChau",
+            "time": "09:45:00.000",
+            "to": "MuiWo"
+        },
+        {
+            "days": 255,
+            "dur": 15,
+            "fare": "16.3",
+            "from": "MuiWo",
+            "time": "10:10:00.000",
+            "to": "ChiMaWan"
+        },
+        {
+            "days": 255,
+            "dur": 20,
+            "fare": "16.3",
+            "from": "ChiMaWan",
+            "time": "10:30:00.000",
+            "to": "CheungChau"
+        },
+        {
+            "days": 255,
+            "dur": 20,
+            "fare": "16.3",
+            "from": "CheungChau",
+            "time": "10:50:00.000",
+            "to": "ChiMaWan"
+        },
+        {
+            "days": 255,
+            "dur": 15,
+            "fare": "16.3",
+            "from": "ChiMaWan",
+            "time": "11:10:00.000",
+            "to": "MuiWo"
+        },
+        {
+            "days": 255,
+            "dur": 20,
+            "fare": "16.3",
+            "from": "MuiWo",
+            "time": "11:35:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 255,
+            "dur": 20,
+            "fare": "16.3",
+            "from": "PengChau",
+            "time": "11:55:00.000",
+            "to": "MuiWo"
+        },
+        {
+            "days": 255,
+            "dur": 35,
+            "fare": "16.3",
+            "from": "MuiWo",
+            "time": "12:15:00.000",
+            "to": "CheungChau"
+        },
+        {
+            "days": 255,
+            "dur": 35,
+            "fare": "16.3",
+            "from": "CheungChau",
+            "time": "12:45:00.000",
+            "to": "MuiWo"
+        },
+        {
+            "days": 255,
+            "dur": 20,
+            "fare": "16.3",
+            "from": "MuiWo",
+            "time": "13:15:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 255,
+            "dur": 20,
+            "fare": "16.3",
+            "from": "PengChau",
+            "time": "13:35:00.000",
+            "to": "MuiWo"
+        },
+        {
+            "days": 255,
+            "dur": 15,
+            "fare": "16.3",
+            "from": "MuiWo",
+            "time": "14:00:00.000",
+            "to": "ChiMaWan"
+        },
+        {
+            "days": 255,
+            "dur": 20,
+            "fare": "16.3",
+            "from": "ChiMaWan",
+            "time": "14:15:00.000",
+            "to": "CheungChau"
+        },
+        {
+            "days": 255,
+            "dur": 20,
+            "fare": "16.3",
+            "from": "CheungChau",
+            "time": "14:45:00.000",
+            "to": "ChiMaWan"
+        },
+        {
+            "days": 255,
+            "dur": 15,
+            "fare": "16.3",
+            "from": "ChiMaWan",
+            "time": "15:00:00.000",
+            "to": "MuiWo"
+        },
+        {
+            "days": 255,
+            "dur": 20,
+            "fare": "16.3",
+            "from": "MuiWo",
+            "time": "15:20:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 255,
+            "dur": 20,
+            "fare": "16.3",
+            "from": "PengChau",
+            "time": "15:40:00.000",
+            "to": "MuiWo"
+        },
+        {
+            "days": 255,
+            "dur": 15,
+            "fare": "16.3",
+            "from": "MuiWo",
+            "time": "16:00:00.000",
+            "to": "ChiMaWan"
+        },
+        {
+            "days": 255,
+            "dur": 20,
+            "fare": "16.3",
+            "from": "ChiMaWan",
+            "time": "16:15:00.000",
+            "to": "CheungChau"
+        },
+        {
+            "days": 255,
+            "dur": 20,
+            "fare": "16.3",
+            "from": "CheungChau",
+            "time": "16:50:00.000",
+            "to": "ChiMaWan"
+        },
+        {
+            "days": 255,
+            "dur": 15,
+            "fare": "16.3",
+            "from": "ChiMaWan",
+            "time": "17:05:00.000",
+            "to": "MuiWo"
+        },
+        {
+            "days": 255,
+            "dur": 20,
+            "fare": "16.3",
+            "from": "MuiWo",
+            "time": "17:30:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 255,
+            "dur": 35,
+            "fare": "16.3",
+            "from": "MuiWo",
+            "time": "17:20:00.000",
+            "to": "CheungChau"
+        },
+        {
+            "days": 255,
+            "dur": 20,
+            "fare": "16.3",
+            "from": "PengChau",
+            "time": "17:55:00.000",
+            "to": "MuiWo"
+        },
+        {
+            "days": 255,
+            "dur": 35,
+            "fare": "16.3",
+            "from": "MuiWo",
+            "time": "18:15:00.000",
+            "to": "CheungChau"
+        },
+        {
+            "days": 255,
+            "dur": 35,
+            "fare": "16.3",
+            "from": "CheungChau",
+            "time": "18:45:00.000",
+            "to": "MuiWo"
+        },
+        {
+            "days": 255,
+            "dur": 20,
+            "fare": "16.3",
+            "from": "MuiWo",
+            "time": "19:30:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 255,
+            "dur": 20,
+            "fare": "16.3",
+            "from": "PengChau",
+            "time": "19:50:00.000",
+            "to": "MuiWo"
+        },
+        {
+            "days": 255,
+            "dur": 15,
+            "fare": "16.3",
+            "from": "MuiWo",
+            "time": "20:10:00.000",
+            "to": "ChiMaWan"
+        },
+        {
+            "days": 255,
+            "dur": 20,
+            "fare": "16.3",
+            "from": "ChiMaWan",
+            "time": "20:30:00.000",
+            "to": "CheungChau"
+        },
+        {
+            "days": 255,
+            "dur": 35,
+            "fare": "16.3",
+            "from": "CheungChau",
+            "time": "21:00:00.000",
+            "to": "MuiWo"
+        },
+        {
+            "days": 255,
+            "dur": 20,
+            "fare": "16.3",
+            "from": "MuiWo",
+            "time": "21:30:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 255,
+            "dur": 20,
+            "fare": "16.3",
+            "from": "PengChau",
+            "time": "21:50:00.000",
+            "to": "MuiWo"
+        },
+        {
+            "days": 255,
+            "dur": 35,
+            "fare": "16.3",
+            "from": "MuiWo",
+            "time": "22:20:00.000",
+            "to": "CheungChau"
+        },
+        {
+            "days": 255,
+            "dur": 20,
+            "fare": "16.3",
+            "from": "CheungChau",
+            "time": "22:50:00.000",
+            "to": "ChiMaWan"
+        },
+        {
+            "days": 255,
+            "dur": 15,
+            "fare": "16.3",
+            "from": "ChiMaWan",
+            "time": "23:05:00.000",
+            "to": "MuiWo"
+        },
+        {
+            "days": 255,
+            "dur": 20,
+            "fare": "16.3",
+            "from": "MuiWo",
+            "time": "23:25:00.000",
+            "to": "PengChau"
+        },
+        {
+            "days": 255,
+            "dur": 20,
+            "fare": "16.3",
+            "from": "PengChau",
+            "time": "23:45:00.000",
+            "to": "MuiWo"
         }
     ],
     "holidays": [
-        "2021-01-02",
-        "2021-01-23",
-        "2021-01-24",
-        "2021-01-25",
-        "2021-04-05",
-        "2021-04-07",
-        "2021-04-08",
-        "2021-04-10",
-        "2021-05-01",
-        "2021-05-26",
-        "2021-06-22",
-        "2021-07-01",
-        "2021-09-30",
-        "2021-10-02",
-        "2021-10-23",
-        "2021-12-25",
-        "2021-12-26"
+        "2025-01-01",
+        "2025-01-29",
+        "2025-01-30",
+        "2025-01-31",
+        "2025-04-04",
+        "2025-04-18",
+        "2025-04-19",
+        "2025-04-21",
+        "2025-05-01",
+        "2025-05-05",
+        "2025-05-31",
+        "2025-07-01",
+        "2025-10-01",
+        "2025-10-07",
+        "2025-10-29",
+        "2025-12-25",
+        "2025-12-26",
+        "2026-01-01",
+        "2026-02-17",
+        "2026-02-18",
+        "2026-02-19",
+        "2026-04-03",
+        "2026-04-04",
+        "2026-04-06",
+        "2026-04-07",
+        "2026-05-01",
+        "2026-05-25",
+        "2026-06-19",
+        "2026-07-01",
+        "2026-09-26",
+        "2026-10-01",
+        "2026-10-19",
+        "2026-12-25",
+        "2026-12-26",
+        "2027-01-01",
+        "2027-02-06",
+        "2027-02-08",
+        "2027-02-09",
+        "2027-03-26",
+        "2027-03-27",
+        "2027-03-29",
+        "2027-04-05",
+        "2027-05-01",
+        "2027-05-13",
+        "2027-06-09",
+        "2027-07-01",
+        "2027-09-16",
+        "2027-10-01",
+        "2027-10-08",
+        "2027-12-25",
+        "2027-12-27"
     ]
 }

@@ -8,6 +8,7 @@ import androidx.lifecycle.LiveData
 import androidx.lifecycle.MutableLiveData
 import androidx.lifecycle.viewModelScope
 import com.lunesu.pengchauferry.*
+import kotlinx.coroutines.Job
 import kotlinx.coroutines.async
 import kotlinx.coroutines.awaitAll
 import kotlinx.coroutines.launch
@@ -25,7 +26,7 @@ class FerryViewModel(
     constructor(application: Application, db: DbOpenHelper) :
         this(application,
             FerryRepository(db, application),
-            HolidayRepository(db)
+            HolidayRepository(db, application)
         ) {
         this.db = db
     }
@@ -105,7 +106,7 @@ class FerryViewModel(
         updateState(pier, getDay(today), true, true)
     }
 
-    private var refreshJob: kotlinx.coroutines.Job? = null
+    private var refreshJob: Job? = null
 
     private fun refreshAndUpdate(from: FerryPier?, filtered: Boolean = true) {
         if (refreshJob?.isActive == true) return

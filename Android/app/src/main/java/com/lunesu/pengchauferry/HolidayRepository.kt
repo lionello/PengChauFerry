@@ -1,5 +1,6 @@
 package com.lunesu.pengchauferry
 
+import android.content.Context
 import android.database.sqlite.SQLiteException
 import android.util.Log
 import kotlinx.coroutines.Dispatchers
@@ -10,12 +11,18 @@ import org.joda.time.LocalDate
 import org.json.JSONException
 import java.io.IOException
 
-open class HolidayRepository(private val db: DbOpenHelper) {
+open class HolidayRepository(private val db: DbOpenHelper, context: Context? = null) {
     private companion object {
         val refreshLock = Mutex()
     }
 
     private val holidayDao = HolidayDao(db)
+
+    init {
+        if (context != null && holidayDao.isEmpty()) {
+            holidayDao.save(JsonData.load(context).holidays.map(LocalDate::parse))
+        }
+    }
 
     open fun getHoliday(day: LocalDate): Boolean = holidayDao.query(day)
 
