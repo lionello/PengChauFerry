@@ -4,7 +4,7 @@ import android.app.Application
 import androidx.arch.core.executor.testing.InstantTaskExecutorRule
 import com.lunesu.pengchauferry.ui.ferry.FerryViewModel
 import kotlinx.coroutines.ExperimentalCoroutinesApi
-import kotlinx.coroutines.test.runBlockingTest
+import kotlinx.coroutines.test.runTest
 import org.joda.time.Duration
 import org.joda.time.LocalDate
 import org.joda.time.LocalDateTime
@@ -42,7 +42,7 @@ class FerryViewModelTest {
     }
 
     @Test
-    fun testSwitchPier() = runBlockingTest {
+    fun testSwitchPier() = runTest {
         val vm = FerryViewModel(
             Application(),
             ferryRepository,
@@ -90,7 +90,7 @@ class FerryViewModelTest {
     }
 
     @Test
-    fun testRefresh() = runBlockingTest {
+    fun testRefresh() = runTest {
         val vm = FerryViewModel(
             Application(),
             ferryRepository,
@@ -102,7 +102,7 @@ class FerryViewModelTest {
     }
 
     @Test
-    fun testUpdateTriggersRefresh() = runBlockingTest {
+    fun testUpdateTriggersRefresh() = runTest {
         val vm = FerryViewModel(
             Application(),
             ferryRepository,

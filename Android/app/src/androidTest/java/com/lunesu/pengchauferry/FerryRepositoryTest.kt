@@ -1,10 +1,12 @@
 package com.lunesu.pengchauferry
 
 import androidx.test.ext.junit.runners.AndroidJUnit4
-import kotlinx.coroutines.runBlocking
+import androidx.test.platform.app.InstrumentationRegistry
+import org.joda.time.LocalTime
 import org.junit.After
 import org.junit.Assert.assertEquals
-import org.junit.Assert.assertNotEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
 import org.junit.Test
 import org.junit.runner.RunWith
 
@@ -24,9 +26,11 @@ class FerryRepositoryTest {
     }
 
     @Test
-    fun testRefresh() = runBlocking {
-        val repo = FerryRepository(db)
-        repo.refresh()
-        assertNotEquals(0, repo.getFerries(FerryPier.PengChau, FerryDay.Monday).size)
+    fun testOfflineSnapshotAndPreviousServiceDay() {
+        val repo = FerryRepository(db, InstrumentationRegistry.getInstrumentation().targetContext)
+        val monday = repo.getFerries(FerryPier.Central, FerryDay.Monday, FerryDay.Sunday)
+        assertTrue(monday.any { it.to == FerryPier.PengChau && it.time == LocalTime(7, 10) })
+        assertTrue(monday.any { it.time == LocalTime(0, 30) && it.nextDay && it.days == FerryDay.SundayAndHolidays })
+        assertFalse(monday.any { it.time == LocalTime(0, 30) && it.days == FerryDay.MondayToSaturday })
     }
 }

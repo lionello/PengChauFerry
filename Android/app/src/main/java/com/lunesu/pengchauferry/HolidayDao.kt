@@ -20,6 +20,9 @@ class HolidayDao(private val db: DbOpenHelper) {
         }
     }
 
+    fun isEmpty(): Boolean = db.readableDatabase.rawQuery("SELECT 1 FROM ${DbOpenHelper.HOLIDAYS} LIMIT 1", null)
+        .use { !it.moveToFirst() }
+
     fun save(holidays: List<LocalDate>) {
         holidays.forEach {
             insert(it)

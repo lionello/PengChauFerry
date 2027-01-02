@@ -10,7 +10,8 @@ data class Ferry(
     val dur: Duration,
     val days: FerryDays,
     val fare: String,
-    val via: FerryPier?
+    val via: FerryPier?,
+    val nextDay: Boolean = false
 ) {
     val endTime: LocalTime get() = time.plus(dur.toPeriod())
 }

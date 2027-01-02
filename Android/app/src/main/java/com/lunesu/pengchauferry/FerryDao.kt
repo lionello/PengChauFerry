@@ -24,10 +24,14 @@ class FerryDao(private val db: DbOpenHelper) {
                 Duration.standardMinutes(dur),
                 FerryDay.intToDays(days),
                 fare,
-                if (via != null) FerryPier.valueOf(via) else null
+                if (via != null) FerryPier.valueOf(via) else null,
+                it.getInt(6) != 0
             )
         }
     }
+
+    fun isEmpty(): Boolean = db.readableDatabase.rawQuery("SELECT 1 FROM ${DbOpenHelper.TIMES} LIMIT 1", null)
+        .use { !it.moveToFirst() }
 
     fun save(result: List<Ferry>, vararg piers: FerryPier) {
         db.writableDatabase.beginTransaction()
@@ -61,6 +65,7 @@ class FerryDao(private val db: DbOpenHelper) {
         values.put("days", FerryDay.daysToInt(ferry.days))
         values.put("fare", ferry.fare)
         values.put("via", ferry.via?.name)
+        values.put("nextDay", ferry.nextDay)
         db.writableDatabase.insertWithOnConflict(
             DbOpenHelper.TIMES, null, values,
             SQLiteDatabase.CONFLICT_REPLACE
@@ -70,7 +75,7 @@ class FerryDao(private val db: DbOpenHelper) {
     fun get(from: FerryPier, to: FerryPier, dow: FerryDay, time: LocalTime): Ferry? {
         return db.readableDatabase.query(
             DbOpenHelper.TIMES,
-            arrayOf("time", "`to`", "durationMin", "days", "fare", "via"),
+            arrayOf("time", "`to`", "durationMin", "days", "fare", "via", "nextDay"),
             "`from`=? and (days & ?) and time=? and `to`=?",
             arrayOf(from.name, dow.flag.toString(), time.toString(), to.name),
             null,
@@ -84,7 +89,7 @@ class FerryDao(private val db: DbOpenHelper) {
     fun query(from: FerryPier, dow: FerryDay): List<Ferry> {
         return db.readableDatabase.query(
             DbOpenHelper.TIMES,
-            arrayOf("time", "`to`", "durationMin", "days", "fare", "via"),
+            arrayOf("time", "`to`", "durationMin", "days", "fare", "via", "nextDay"),
             "`from`=? and (days & ?)",
             arrayOf(from.name, dow.flag.toString()),
             null,

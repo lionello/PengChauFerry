@@ -1,12 +1,15 @@
 package com.lunesu.pengchauferry.ui.ferry
 
+import android.Manifest
 import android.annotation.SuppressLint
 import android.app.Application
+import android.content.pm.PackageManager
 import android.location.Criteria
 import android.location.Location
 import android.location.LocationListener
 import android.location.LocationManager
 import android.os.Bundle
+import androidx.core.content.ContextCompat.checkSelfPermission
 import androidx.core.content.ContextCompat.getSystemService
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.LiveData
@@ -36,18 +39,21 @@ class LocationViewModel(application: Application) : AndroidViewModel(application
 
     @SuppressLint("MissingPermission")
     fun refresh() {
+        val application = getApplication<Application>()
+        val fine = checkSelfPermission(application, Manifest.permission.ACCESS_FINE_LOCATION) == PackageManager.PERMISSION_GRANTED
+        val coarse = checkSelfPermission(application, Manifest.permission.ACCESS_COARSE_LOCATION) == PackageManager.PERMISSION_GRANTED
+        if (!fine && !coarse) return
         stop()
 
-        val oneMinuteAgo = System.currentTimeMillis() / 1000L - 60
-        locationManager?.getProviders(true)?.forEach {
-            val lastLocation = locationManager.getLastKnownLocation(it)
-            if (lastLocation != null && lastLocation.time >= oneMinuteAgo && lastLocation.accuracy <= _accuracy) {
+        val oneMinuteAgo = System.currentTimeMillis() - 60_000L
+        val criteria = Criteria().apply { accuracy = if (fine) Criteria.ACCURACY_FINE else Criteria.ACCURACY_COARSE }
+        locationManager?.getProviders(criteria, true)?.forEach {
+            val lastLocation: Location = locationManager.getLastKnownLocation(it) ?: return@forEach
+            if (lastLocation.time >= oneMinuteAgo && lastLocation.accuracy <= _accuracy) {
                 _location.value = lastLocation
             }
         }
 
-        val criteria = Criteria()
-        criteria.accuracy = Criteria.ACCURACY_FINE
         val bestProvider = locationManager?.getBestProvider(criteria, true)
         if (bestProvider != null) {
             locationManager?.requestLocationUpdates(bestProvider, 1000, 0.0f, this)

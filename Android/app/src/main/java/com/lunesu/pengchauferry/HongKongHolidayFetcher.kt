@@ -1,27 +1,25 @@
 package com.lunesu.pengchauferry
 
-import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.withContext
 import org.joda.time.LocalDate
-import org.joda.time.format.DateTimeFormatterBuilder
-import org.jsoup.nodes.Document
+import org.joda.time.format.ISODateTimeFormat
+import org.json.JSONObject
 
-object HongKongHolidayFetcher {
-    private val formatter = DateTimeFormatterBuilder().appendPattern("dd MMMM").toFormatter()
+internal object HongKongHolidayFetcher {
+    const val url = "https://www.1823.gov.hk/common/ical/en.json"
+    private val format = ISODateTimeFormat.basicDate()
 
-    suspend fun fetch(): List<LocalDate> = withContext(Dispatchers.IO) {
-        val document = Utils.retryJsoupGet(Constants.holidayUrl)
-        parse(document)
-    }
-
-    fun parse(document: Document): List<LocalDate> {
-        return document
-            .select("article section table tbody tr td ~ td")
-            .mapNotNull {
-                try {
-                    // Replace &nbsp; with space
-                    LocalDate.parse(it.text().replace('\u00a0', ' '), formatter).withYear(Constants.YEAR)
-                } catch (e: IllegalArgumentException) { null }
+    fun parse(body: ByteArray): List<LocalDate> {
+        val calendars = JSONObject(body.toString(Charsets.UTF_8).removePrefix("\uFEFF")).getJSONArray("vcalendar")
+        val dates = buildSet {
+            for (index in 0 until calendars.length()) {
+                val events = calendars.getJSONObject(index).getJSONArray("vevent")
+                for (event in 0 until events.length()) {
+                    val date = events.getJSONObject(event).getJSONArray("dtstart").getString(0)
+                    add(format.parseLocalDate(date))
+                }
             }
+        }
+        require(dates.size >= 15)
+        return dates.sorted()
     }
 }

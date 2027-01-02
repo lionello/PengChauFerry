@@ -10,8 +10,7 @@ class JsonData(val holidays: Array<String>, val ferries: Array<Ferry>) {
     companion object {
 
         fun load(context: Context): JsonData {
-            val inputStream = context.assets.open("db.json")
-            val obj = JSONObject(String(inputStream.readBytes(), Charsets.UTF_8))
+            val obj = context.assets.open("db.json").bufferedReader(Charsets.UTF_8).use { JSONObject(it.readText()) }
             return JsonData(
                 obj.getJSONArray("holidays").map { it.toString() },
                 obj.getJSONArray("ferries").map { parseFerry(it as JSONObject) }
@@ -29,7 +28,8 @@ class JsonData(val holidays: Array<String>, val ferries: Array<Ferry>) {
                 Duration.standardMinutes(obj.getLong("dur")),
                 FerryDay.intToDays(obj.getInt("days")),
                 obj.getString("fare"),
-                obj.optString("via").let { if (it == "") null else FerryPier.valueOf(it) }
+                obj.optString("via").let { if (it == "") null else FerryPier.valueOf(it) },
+                obj.optBoolean("nextDay")
             )
     }
 }

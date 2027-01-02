@@ -6,14 +6,19 @@ import android.content.Intent
 import android.content.pm.PackageManager
 import android.content.res.Resources
 import android.net.Uri
+import android.os.Build
 import android.os.Bundle
 import android.view.Menu
 import android.view.MenuItem
+import android.view.View
 import android.widget.Toast
 import androidx.activity.viewModels
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.app.ActivityCompat
 import androidx.core.content.ContextCompat
+import androidx.core.view.ViewCompat
+import androidx.core.view.WindowCompat
+import androidx.core.view.WindowInsetsCompat
 import androidx.lifecycle.Observer
 import com.lunesu.pengchauferry.ui.ferry.FerryFragment
 import com.lunesu.pengchauferry.ui.ferry.FerryViewModel
@@ -51,6 +56,21 @@ class FerryActivity : AppCompatActivity() {
         }
 
         setContentView(R.layout.ferry_activity)
+        setSupportActionBar(findViewById(R.id.ferry_toolbar))
+        if (Build.VERSION.SDK_INT >= 35) {
+            WindowCompat.setDecorFitsSystemWindows(window, false)
+            val root = findViewById<View>(R.id.ferry_shell)
+            WindowCompat.getInsetsController(window, root).apply {
+                isAppearanceLightStatusBars = false
+                isAppearanceLightNavigationBars = false
+            }
+            ViewCompat.setOnApplyWindowInsetsListener(root) { view, insets ->
+                val safe = insets.getInsets(WindowInsetsCompat.Type.systemBars() or WindowInsetsCompat.Type.displayCutout())
+                view.setPadding(safe.left, safe.top, safe.right, safe.bottom)
+                WindowInsetsCompat.CONSUMED
+            }
+            ViewCompat.requestApplyInsets(root)
+        }
         if (savedInstanceState == null) {
             supportFragmentManager.beginTransaction()
                 .replace(R.id.container, FerryFragment.newInstance())
@@ -92,12 +112,12 @@ class FerryActivity : AppCompatActivity() {
     override fun onStart() {
         super.onStart()
 
-        val permission = Manifest.permission.ACCESS_FINE_LOCATION
+        val permission = Manifest.permission.ACCESS_COARSE_LOCATION
 
         shouldSwitchPier = true
         if (ContextCompat.checkSelfPermission(this, permission) != PackageManager.PERMISSION_GRANTED) {
             // Request permission now (can be used next time)
-            ActivityCompat.requestPermissions(this, arrayOf(permission),
+            ActivityCompat.requestPermissions(this, arrayOf(Manifest.permission.ACCESS_FINE_LOCATION, permission),
                 MY_PERMISSION_REQUEST_CODE
             )
         }

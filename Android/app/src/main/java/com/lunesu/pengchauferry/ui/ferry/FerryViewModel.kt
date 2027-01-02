@@ -8,6 +8,7 @@ import androidx.lifecycle.LiveData
 import androidx.lifecycle.MutableLiveData
 import androidx.lifecycle.viewModelScope
 import com.lunesu.pengchauferry.*
+import kotlinx.coroutines.Job
 import kotlinx.coroutines.async
 import kotlinx.coroutines.awaitAll
 import kotlinx.coroutines.launch
@@ -24,8 +25,8 @@ class FerryViewModel(
 
     constructor(application: Application, db: DbOpenHelper) :
         this(application,
-            FerryRepository(db),
-            HolidayRepository(db)
+            FerryRepository(db, application),
+            HolidayRepository(db, application)
         ) {
         this.db = db
     }
@@ -59,7 +60,7 @@ class FerryViewModel(
     val time: LiveData<LocalDateTime> get() = _time
 
     fun shouldRefresh(lastRefresh: LocalDateTime?): Boolean =
-        lastRefresh == null || (today.dayOfMonth == 1 && lastRefresh.toLocalDate() != today)
+        lastRefresh?.toLocalDate() != today
 
     private fun shouldRefresh() : Boolean =
         holidayRepository.shouldRefresh()
@@ -67,20 +68,13 @@ class FerryViewModel(
             || shouldRefresh(Preferences(getApplication()).lastRefresh)
 
     private fun updateState(from: FerryPier, dow: FerryDay, autoRefresh: Boolean, filtered: Boolean) {
-        var ferries = ferryRepository.getFerries(from, dow)
-        if (autoRefresh && (ferries.isEmpty() || shouldRefresh())) {
-            refreshAndUpdate(from)
-        } else {
-            if (filtered) {
-                val now = _time.value?.toLocalTime()
-                ferries = ferries.filter { it.time >= now }
-            }
-            _state.value = State(
-                ferries,
-                from,
-                dow
-            )
+        var ferries = ferryRepository.getFerries(from, dow, getDay(today.minusDays(1)))
+        if (filtered) {
+            val now = _time.value!!.toLocalTime()
+            ferries = ferries.filter { it.time >= now }
         }
+        _state.value = State(ferries, from, dow)
+        if (autoRefresh && shouldRefresh()) refreshAndUpdate(from)
     }
 
     private val today: LocalDate get() = _time.value!!.toLocalDate()
@@ -112,14 +106,17 @@ class FerryViewModel(
         updateState(pier, getDay(today), true, true)
     }
 
-    private fun refreshAndUpdate(from: FerryPier?) = viewModelScope.launch {
-        awaitAll(
-            async { holidayRepository.refresh() },
-            async { ferryRepository.refresh() }
-        )
-        Preferences(getApplication()).lastRefresh = _time.value
-        from?.let {
-            updateState(it, getDay(today), false, true)
+    private var refreshJob: Job? = null
+
+    private fun refreshAndUpdate(from: FerryPier?, filtered: Boolean = true) {
+        if (refreshJob?.isActive == true) return
+        refreshJob = viewModelScope.launch {
+            awaitAll(
+                async { holidayRepository.refresh() },
+                async { ferryRepository.refresh() }
+            )
+            Preferences(getApplication()).lastRefresh = _time.value
+            (state.value?.from ?: from)?.let { updateState(it, getDay(today), false, filtered) }
         }
     }
 
@@ -129,7 +126,8 @@ class FerryViewModel(
 
     fun fetchAll() {
         _state.value?.let {
-            updateState(it.from, it.day, true, false)
+            updateState(it.from, it.day, false, false)
+            refreshAndUpdate(it.from, filtered = false)
         }
     }
 }

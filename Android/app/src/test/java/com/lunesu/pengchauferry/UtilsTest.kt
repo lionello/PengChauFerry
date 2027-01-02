@@ -1,7 +1,7 @@
 package com.lunesu.pengchauferry
 
 import kotlinx.coroutines.ExperimentalCoroutinesApi
-import kotlinx.coroutines.test.runBlockingTest
+import kotlinx.coroutines.test.runTest
 import org.junit.Assert.*
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -25,24 +25,19 @@ class UtilsTest {
     }
 
     @Test
-    fun testRetry() = runBlockingTest {
+    fun testRetry() = runTest {
         var i = 0
         Utils.retry(2, 100) { if (i++ == 0) throw RuntimeException() }
         assertEquals(2, i)
     }
 
     @Test(expected = RuntimeException::class)
-    fun testRetryFail() = runBlockingTest {
+    fun testRetryFail() = runTest {
         Utils.retry(2, 100) { throw RuntimeException() }
     }
 
-    @Test
-    fun testRetryJsoupGet() = runBlockingTest {
-        Utils.retryJsoupGet("https://www.google.com/")
-    }
-
     @Test(expected = IllegalArgumentException::class)
-    fun testRetryJsoupGetFail() = runBlockingTest {
+    fun testRetryJsoupGetFail() = runTest {
         Utils.retryJsoupGet("asf")
     }
 }

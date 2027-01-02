@@ -100,13 +100,14 @@ class FerryFragment : Fragment(), AdapterView.OnItemSelectedListener {
             }
         })
 
-        val from = savedInstanceState?.getString("from") ?: "PengChau"
-        viewModel.switchPier(FerryPier.valueOf(from))
+        val name = savedInstanceState?.getString("from")
+        val from = PIERS.firstOrNull { it.name == name } ?: FerryPier.PengChau
+        viewModel.switchPier(from)
     }
 
     override fun onSaveInstanceState(outState: Bundle) {
         super.onSaveInstanceState(outState)
-        outState.putString("from", viewModel.state.value?.from.toString())
+        outState.putString("from", viewModel.state.value?.from?.name)
     }
 
     private fun updateWalkingTime(from: Location, to: FerryPier) {
@@ -166,9 +167,10 @@ class FerryFragment : Fragment(), AdapterView.OnItemSelectedListener {
         var selected: Int = -1
             set(value) {
                 if (field != value) {
-                    this.notifyItemChanged(field)
-                    this.notifyItemChanged(value)
+                    val previous = field
                     field = value
+                    if (previous in ferries.indices) notifyItemChanged(previous)
+                    if (value in ferries.indices) notifyItemChanged(value)
                 }
             }
 

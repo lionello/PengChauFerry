@@ -1,0 +1,9 @@
+# Peng Chau Ferries
+
+- Android lives in `Android/` (Kotlin, package `com.lunesu.pengchauferry`). iOS lives in `iOS/` (Swift, bundle ID `com.lunesu.PengChauFerry`). Keep these IDs for updates to the existing store listings.
+- Both apps read the Hong Kong Transport Department's [timetable CSVs](https://data.gov.hk/en-data/dataset/hk-td-wcms_8-ferry-services-tt-ft) and [public-holiday JSON](https://data.gov.hk/en-data/dataset/hk-dpo-statistic-cal/resource/7ce98bb9-6330-414d-83fa-48aa4f253789). Keep route, service-day, and after-midnight handling aligned. The feeds contain scheduled service. Check operator notices for temporary changes.
+- Keep HTTP validators with the accepted schedule. Send `If-None-Match` and `If-Modified-Since` when supplied, and skip parsing on a 304 or identical response. Preserve the last good data if an update fails or cannot be validated. Keep a bundled timetable for offline installs.
+- Android uses JDK 17 and SDK 36. From `Android/`, run `./gradlew testDebug assembleDebug bundleRelease assembleDebugAndroidTest`. Set `PENGCHAU_LIVE_TESTS=1` to also check the current upstream feeds. Run `./gradlew connectedDebugAndroidTest` with an emulator or device.
+- On macOS, test iOS with `xcodebuild test -scheme PengChauFerry -destination 'platform=iOS Simulator,id=<device-id>' CODE_SIGNING_ALLOWED=NO` from `iOS/`. Use `xcrun simctl list devices available` to find an installed simulator.
+- GitHub Actions builds both apps weekly and on relevant PRs. Merge after the relevant checks pass. Weekly builds run CI. Store uploads require release signing and access to the original store records.
+- Before uploading, check the version and build numbers in the store console. Keep signing keys and credentials outside Git. Verify the Android bundle in Play Internal Testing and the iOS archive in TestFlight before production submission.
