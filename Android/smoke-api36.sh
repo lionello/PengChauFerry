@@ -8,6 +8,8 @@ adb shell pm grant com.lunesu.pengchauferry android.permission.ACCESS_COARSE_LOC
 adb shell am start -W -n com.lunesu.pengchauferry/.FerryActivity
 sleep 4
 adb exec-out screencap -p > "$repo/android-36.png"
+adb logcat -b crash -d -t 160
+adb shell dumpsys activity activities | grep -E "mResumedActivity|topResumedActivity" || true
 adb shell uiautomator dump /sdcard/window.xml
 adb shell cat /sdcard/window.xml | grep -Eo 'Peng Chau Ferries|Cheung Chau|Central|Discovery Bay|Mui Wo' | sort -u
 ./gradlew connectedDebugAndroidTest
