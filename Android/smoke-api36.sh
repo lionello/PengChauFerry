@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+set -euo pipefail
+repo="$PWD"
+cd Android
+./gradlew assembleDebug
+adb install app/build/outputs/apk/debug/app-debug.apk
+adb shell pm grant com.lunesu.pengchauferry android.permission.ACCESS_COARSE_LOCATION
+adb shell am start -W -n com.lunesu.pengchauferry/.FerryActivity
+sleep 4
+adb exec-out screencap -p > "$repo/android-36.png"
+adb shell uiautomator dump /sdcard/window.xml
+adb shell cat /sdcard/window.xml | rg -o 'Peng Chau Ferries|Cheung Chau|Central|Discovery Bay|Mui Wo' | sort -u
+./gradlew connectedDebugAndroidTest

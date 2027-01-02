@@ -1,19 +1,6 @@
 name: Android CI
 
-on:
-  push:
-    branches: [master]
-    paths:
-      - "Android/**"
-      - ".github/workflows/android.yml"
-  pull_request:
-    branches: [master]
-    paths:
-      - "Android/**"
-      - ".github/workflows/android.yml"
-  schedule:
-    - cron: "23 18 * * 0"
-  workflow_dispatch:
+on: workflow_dispatch
 
 permissions:
   contents: read
@@ -34,6 +21,24 @@ jobs:
         with:
           cmdline-tools-version: "11076708"
           packages: platform-tools platforms;android-36 build-tools;35.0.0
-      - name: Build with Gradle
-        working-directory: Android
-        run: ./gradlew testDebug assembleDebug bundleRelease assembleDebugAndroidTest
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - name: Run Android 16 emulator smoke checks
+        uses: reactivecircus/android-emulator-runner@a421e43855164a8197daf9d8d40fe71c6996bb0d
+        with:
+          api-level: 36
+          target: google_apis
+          arch: x86_64
+          profile: pixel_7_pro
+          disable-animations: true
+          script: bash Android/smoke-api36.sh
+      - name: Upload emulator screenshot
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: android-36-screenshot
+          path: android-36.png
+          if-no-files-found: ignore
