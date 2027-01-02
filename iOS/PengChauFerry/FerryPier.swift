@@ -27,9 +27,9 @@ public enum FerryPier: String, Codable {
         .PengChau: Coordinate(latitude: 22.28458, longitude: 114.03711),
         .PengChauPublic: Coordinate(latitude: 22.28425, longitude: 114.03794),
         .TrappistMonastery: Coordinate(latitude: 22.2819, longitude: 114.0225),
-        .DiscoveryBay: Coordinate(latitude: 22.2937, longitude: 114.0210),
+        .DiscoveryBay: Coordinate(latitude: 22.2932261, longitude: 114.0215877),
         .MuiWo: Coordinate(latitude: 22.2647, longitude: 114.0019),
-        .MuiWoLanding: Coordinate(latitude: 22.2650, longitude: 114.0020),
+        .MuiWoLanding: Coordinate(latitude: 22.2644959, longitude: 114.0020454),
         .CheungChau: Coordinate(latitude: 22.2084, longitude: 114.0287),
         .ChiMaWan: Coordinate(latitude: 22.2393, longitude: 113.9995),
         .HeiLingChau: Coordinate(latitude: 22.2579, longitude: 114.0280)

@@ -122,6 +122,7 @@ struct FerryView: View {
                         }
                         .padding()
                     }
+                    .accessibilityIdentifier("departure-pier")
                     .background(Color.white)
                     .cornerRadius(7)
                 }//VStack

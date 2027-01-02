@@ -23,13 +23,25 @@ class PengChauFerryUITests: XCTestCase {
         // Put teardown code here. This method is called after the invocation of each test method in the class.
     }
 
-    func testExample() {
-        // UI tests must launch the application that they test.
+    func testDeparturePicker() {
         let app = XCUIApplication()
         app.launch()
+        let system = XCUIApplication(bundleIdentifier: "com.apple.springboard")
+        let locationAlert = system.alerts.firstMatch
+        if locationAlert.waitForExistence(timeout: 3) {
+            let deny = locationAlert.buttons["Don’t Allow"]
+            if deny.exists { deny.tap() }
+        }
 
-        // Use recording to get started writing UI tests.
-        // Use XCTAssert and related functions to verify your tests produce the correct results.
+        let departure = app.buttons["departure-pier"]
+        XCTAssertTrue(departure.waitForExistence(timeout: 5))
+        departure.tap()
+        XCTAssertTrue(app.pickerWheels.firstMatch.waitForExistence(timeout: 5))
+
+        let screenshot = XCTAttachment(screenshot: app.screenshot())
+        screenshot.name = "Peng Chau departure piers"
+        screenshot.lifetime = .keepAlways
+        add(screenshot)
     }
 
     func testLaunchPerformance() {

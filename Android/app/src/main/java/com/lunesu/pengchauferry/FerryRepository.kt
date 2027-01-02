@@ -39,18 +39,16 @@ open class FerryRepository(private val db: DbOpenHelper, context: Context? = nul
         val schedule = publicTimetable?.current ?: return departures
         val base = departures.filterNot { ferry ->
             replacedRoutes.any { ferry.from in it.piers && ferry.to in it.piers }
-        }.map { ferry ->
-            if (setOf(ferry.from, ferry.to) == setOf(FerryPier.DiscoveryBay, FerryPier.MuiWo)) {
-                ferry.copy(
-                    from = if (ferry.from == FerryPier.MuiWo) FerryPier.MuiWoLanding else ferry.from,
-                    to = if (ferry.to == FerryPier.MuiWo) FerryPier.MuiWoLanding else ferry.to
-                )
-            } else ferry
         }
-        val direct = if (from == FerryPier.MuiWoLanding) {
-            getFerries(FerryPier.MuiWo, day, previousDay).filter { it.to == FerryPier.DiscoveryBay }
-                .map { it.copy(from = from) }
-        } else base.filter { it.from == from }
+        val direct = when (from) {
+            FerryPier.MuiWoLanding -> getFerries(FerryPier.MuiWo, day, previousDay)
+                .filter { it.to == FerryPier.DiscoveryBay }.map { it.copy(from = from) }
+            FerryPier.MuiWo -> base.filter { it.to != FerryPier.DiscoveryBay }
+            FerryPier.DiscoveryBay -> base.map {
+                if (it.to == FerryPier.MuiWo) it.copy(to = FerryPier.MuiWoLanding) else it
+            }
+            else -> base
+        }
         return (direct + schedule.departures(from, date, day, nextDay = false) +
             schedule.departures(from, date.minusDays(1), previousDay, nextDay = true))
             .sortedBy(Ferry::time)

@@ -35,4 +35,13 @@ jobs:
           echo "device=$DEVICE" >> "$GITHUB_OUTPUT"
       - name: Test
         working-directory: iOS
-        run: xcodebuild test -scheme PengChauFerry -destination "platform=iOS Simulator,id=${{ steps.sim.outputs.device }}" CODE_SIGNING_ALLOWED=NO
+        run: xcodebuild test -scheme PengChauFerry -destination "platform=iOS Simulator,id=${{ steps.sim.outputs.device }}" -resultBundlePath "$RUNNER_TEMP/pengchau.xcresult" CODE_SIGNING_ALLOWED=NO
+      - name: Export simulator screenshots
+        if: github.event_name == 'pull_request'
+        run: xcrun xcresulttool export attachments --path "$RUNNER_TEMP/pengchau.xcresult" --output-path "$RUNNER_TEMP/pengchau-screenshots"
+      - uses: actions/upload-artifact@v4
+        if: github.event_name == 'pull_request'
+        with:
+          name: PengChauFerry-simulator-screenshots
+          path: ${{ runner.temp }}/pengchau-screenshots
+          if-no-files-found: error
