@@ -48,8 +48,8 @@ class LocationViewModel(application: Application) : AndroidViewModel(application
         val oneMinuteAgo = System.currentTimeMillis() - 60_000L
         val criteria = Criteria().apply { accuracy = if (fine) Criteria.ACCURACY_FINE else Criteria.ACCURACY_COARSE }
         locationManager?.getProviders(criteria, true)?.forEach {
-            val lastLocation = locationManager.getLastKnownLocation(it)
-            if (lastLocation != null && lastLocation.time >= oneMinuteAgo && lastLocation.accuracy <= _accuracy) {
+            val lastLocation: Location = locationManager.getLastKnownLocation(it) ?: return@forEach
+            if (lastLocation.time >= oneMinuteAgo && lastLocation.accuracy <= _accuracy) {
                 _location.value = lastLocation
             }
         }
