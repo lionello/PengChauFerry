@@ -22,7 +22,10 @@ internal enum class TransportDepartmentTimetable(
     fun parse(body: ByteArray): List<Ferry> {
         return CSVFormat.DEFAULT.parse(body.toString(Charsets.UTF_8).removePrefix("\uFEFF").reader()).use { csv ->
             val rows = csv.iterator()
-            require(rows.hasNext() && rows.next().toList() == listOf("Direction", "Service Date", "Service Hour", "Remark"))
+            require(rows.hasNext())
+            val header = rows.next()
+            val columns = listOf("Direction", "Service Date", "Service Hour", "Remark")
+            require(header.size() == columns.size && columns.indices.all { header[it] == columns[it] })
             val ferries = rows.asSequence().flatMap { row ->
                 require(row.size() == 4)
                 if (this == DiscoveryMuiWo && row[1].trim() == "Mondays to Fridays (School Days only)") {
