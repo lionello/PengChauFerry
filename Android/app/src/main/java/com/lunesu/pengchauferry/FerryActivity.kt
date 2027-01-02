@@ -58,7 +58,8 @@ class FerryActivity : AppCompatActivity() {
         setContentView(R.layout.ferry_activity)
         if (Build.VERSION.SDK_INT >= 35) {
             WindowCompat.setDecorFitsSystemWindows(window, false)
-            val root = findViewById<View>(androidx.appcompat.R.id.action_bar_root)
+            val root = findViewById<View>(androidx.appcompat.R.id.decor_content_parent)
+                ?: findViewById<View>(android.R.id.content)
             ViewCompat.setOnApplyWindowInsetsListener(root) { view, insets ->
                 val safe = insets.getInsets(WindowInsetsCompat.Type.systemBars() or WindowInsetsCompat.Type.displayCutout())
                 view.setPadding(safe.left, safe.top, safe.right, safe.bottom)
